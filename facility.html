@@ -9,10 +9,6 @@
     <link rel="shortcut icon" type="image/jpeg" href="logo.jpeg">
     <title>Campus & Facilities - Anish Jadhav Memorial Foundation</title>
 
-    <link rel="stylesheet" href="facility.css">
-    <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="footer.css">
-
     <!-- Google Fonts -->
     <link
         href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap"
@@ -20,7 +16,12 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
     <link rel="stylesheet" href="About.css">
+    <link rel="stylesheet" href="facility.css">
+    <link rel="stylesheet" href="css/partnership-component.css">
 </head>
 
 <body>
@@ -144,16 +145,18 @@
                             <span data-i18n="explore_facilities_btn">Explore Our Facilities</span> <i
                                 class="fa-solid fa-arrow-right"></i>
                         </a>
-                        <div class="hero-script-annotation">
-                            <span>Better Resources<br>Brighter Future</span>
-                        </div>
                     </div>
                 </div>
-                <div class="hero-right-media">
+                <div class="hero-center-media">
                     <div class="hero-image-frame">
                         <img src="building.jpeg" alt="AJMF Campus Building">
                     </div>
                     <img src="12_left_botanical_decor.png" alt="Leaves" class="hero-leaf-backdrop">
+                </div>
+                <div class="hero-right-annotation">
+                    <div class="hero-script-annotation">
+                        <span>Better Resources<br>Brighter Future</span>
+                    </div>
                 </div>
             </div>
         </section>
@@ -329,10 +332,6 @@
                     <div class="callout-icon-sketch">
                         <i class="fa-solid fa-graduation-cap"></i>
                     </div>
-                    <button id="calloutViewAllBtn" class="btn-primary-orange" type="button">
-                        <span data-i18n="view_all_facilities">View All Facilities</span> <i
-                            class="fa-solid fa-arrow-right"></i>
-                    </button>
                 </div>
             </div>
 
@@ -553,125 +552,13 @@
             </div>
         </section>
 
+    
+    <div data-shared-partnership></div>
+
     </main>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-        <div class="footer-container">
-
-            <!-- Column 1 -->
-            <div class="footer-col foundation">
-                <div class="logo-box">
-                    <img src="logo.jpeg" alt="AJMF Logo">
-                    <div class="footer-logo-content">
-                        <h2>Anish Jadhav <br> Memorial Foundation</h2>
-                        <p>EDUCATE • EMPOWER • ELEVATE</p>
-                    </div>
-                </div>
-
-                <p class="foundation-text" data-i18n="footer_foundation_text">
-                    Empowering young minds through education,
-                    research and community support.
-                </p>
-
-                <div class="social-icons">
-                    <a href="https://www.facebook.com/anishjmf" target="_blank" rel="noopener noreferrer"
-                        aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://www.instagram.com/explore/locations/112795623857018/anish-jadhav-memorial-foundation/"
-                        target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i
-                            class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/posts/brigadier-dr-kishor-jadhav-ph-d-97a3934b_anish-jadhav-memorial-foundation-skilling-activity-7180232279640719360-Uw2g/"
-                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a href="https://www.youtube.com/@AnishJadhavMemorialFoundation" target="_blank"
-                        rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                </div>
-            </div>
-
-            <!-- Column 2 -->
-            <div class="footer-col">
-                <h3 data-i18n="footer_quick_links">Quick Links</h3>
-                <ul>
-                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
-                    <li><a href="About.html" data-i18n="nav_about">About Anish</a></li>
-                    <li><a href="programs.html" data-i18n="nav_academics">Academics</a></li>
-                    <li><a href="gallery.html" data-i18n="nav_studentlife">Student Life</a></li>
-                    <li><a href="contact.html" data-i18n="nav_contact">Contact Us</a></li>
-                </ul>
-            </div>
-
-            <!-- Column 3 -->
-            <div class="footer-col">
-                <h3 data-i18n="nav_programs">Our Programs</h3>
-                <ul>
-                    <li><a href="programs.html#school-of-programming" data-i18n="prog_sop">School of Programming</a>
-                    </li>
-                    <li><a href="programs.html#school-of-business" data-i18n="prog_sob">School of Business</a></li>
-                    <li><a href="programs.html#school-of-finance" data-i18n="prog_sof">School of Finance</a></li>
-                    <li><a href="programs.html#school-of-education" data-i18n="prog_soe">School of Education</a></li>
-                    <li><a href="programs.html#school-of-second-chance" data-i18n="prog_sosc">School of Second
-                            Chance</a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Column 4 -->
-            <div class="footer-col contact">
-                <h3 data-i18n="nav_contact">Contact Us</h3>
-                <p>
-                    <i class="fas fa-map-marker-alt"></i>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Anish+Jadhav+Memorial+Foundation+JW3M%2BC7+Gharukul+Properties+Survey+No.+60%2F1+Pathare+Wasti+Lohegaon+Pune+Maharashtra+411047+India"
-                        target="_blank" rel="noopener noreferrer">
-                        Anish Jadhav Memorial Foundation<br>
-                        JW3M+C7, Gharukul Properties,<br>
-                        Survey No. 60/1, Pathare Wasti,<br>
-                        Lohegaon, Pune,<br>
-                        Maharashtra 411047, India
-                    </a>
-                </p>
-                <p>
-                    <i class="fas fa-phone-alt"></i>
-                    <a href="tel:+919906155699">+91 99061 55699</a>
-                </p>
-                <p>
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:info@ajmfoundation.org">info@ajmfoundation.org</a>
-                </p>
-                <p>
-                    <i class="fas fa-globe"></i>
-                    <a href="http://anishjadhavmemorialfoundation.org/" target="_blank" rel="noopener noreferrer">
-                        anishjadhavmemorialfoundation.org
-                    </a>
-                </p>
-            </div>
-
-            <!-- Column 5 -->
-            <div class="footer-col newsletter">
-                <h3 data-i18n="footer_newsletter_title">Newsletter</h3>
-                <p data-i18n="footer_newsletter_desc">
-                    Stay updated with our latest
-                    initiatives and stories.
-                </p>
-                <form class="newsletter-form" novalidate>
-                    <input type="email" class="newsletter-email" placeholder="Enter your email"
-                        data-i18n-placeholder="placeholder_email" required aria-label="Email address">
-                    <button type="submit" data-i18n="subscribe">Subscribe</button>
-                    <div class="newsletter-message" aria-live="polite"></div>
-                </form>
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-            <p>
-                © 2026 Anish Jadhav Memorial Foundation.
-                <span data-i18n="footer_rights">All Rights Reserved.</span>
-            </p>
-            <p data-i18n="footer_tagline">
-                Designed with ❤️ for a better tomorrow
-            </p>
-        </div>
-    </footer>
+    <div data-shared-footer></div>
 
     <!-- ================= FACILITY IMAGE LIGHTBOX MODAL ================= -->
     <div class="facility-lightbox-modal" id="facilityLightbox" aria-hidden="true" role="dialog">
@@ -683,6 +570,8 @@
             <div class="facility-lightbox-caption" id="lightboxCaption"></div>
         </div>
     </div>
+<script src="js/partnership-component.js"></script>
+<script src="js/footer-component.js"></script>
 
     <script src="js/translations.js"></script>
     <script src="js/language.js"></script>
@@ -694,7 +583,6 @@
             const wrapper = document.getElementById('newFacilitiesWrapper');
             const btnText = document.getElementById('viewMoreBtnText');
             const btnIcon = document.getElementById('viewMoreBtnIcon');
-            const calloutBtn = document.getElementById('calloutViewAllBtn');
 
             function toggleFacilities() {
                 if (wrapper) {
@@ -713,16 +601,6 @@
 
             if (toggleBtn) {
                 toggleBtn.addEventListener('click', toggleFacilities);
-            }
-
-            if (calloutBtn) {
-                calloutBtn.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    if (wrapper && !wrapper.classList.contains('expanded')) {
-                        toggleFacilities();
-                    }
-                    wrapper.scrollIntoView({ behavior: 'smooth' });
-                });
             }
         });
     </script>
