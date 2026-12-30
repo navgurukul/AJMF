@@ -199,6 +199,9 @@ function applyTranslations(lang, isInitialLoad = false) {
         return;
     }
 
+    // Ensure any dynamically added elements are captured before translating
+    captureDefaultContent();
+
     // Translate Text Elements (data-i18n)
     const elements = document.querySelectorAll('[data-i18n]');
     elements.forEach(function (el) {
@@ -265,6 +268,11 @@ function applyTranslations(lang, isInitialLoad = false) {
 
     // Update active UI state on language switcher controls
     updateSwitcherUI(lang);
+
+    // Notify dynamic page components (modals, read-more toggles, etc.)
+    try {
+        window.dispatchEvent(new CustomEvent('ajmfLanguageChange', { detail: { lang: lang } }));
+    } catch (e) {}
 }
 
 /**
@@ -273,7 +281,7 @@ function applyTranslations(lang, isInitialLoad = false) {
  */
 function updateElementTextPreservingIcons(el, newText) {
     const icons = el.querySelectorAll('i, svg');
-    if (icons.length > 0) {
+    if (icons.length > 0 && !/<(?:i|svg)\b/i.test(newText)) {
         const iconNodes = Array.from(icons).map(function (icon) { return icon.cloneNode(true); });
         const isIconFirst = el.firstElementChild && (el.firstElementChild.tagName === 'I' || el.firstElementChild.tagName === 'SVG');
         

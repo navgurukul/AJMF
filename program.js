@@ -225,6 +225,9 @@ if (cardsContainer) {
         `;
     });
 
+    if (typeof captureDefaultContent === 'function') {
+        captureDefaultContent();
+    }
     if (typeof applyTranslations === 'function') {
         const savedLang = localStorage.getItem('language') || 'en';
         applyTranslations(savedLang);
@@ -327,57 +330,79 @@ function closeSofVideoModal() {
 const campusSchedule = [
     {
         icon: "💪",
+        timeKey: "sched_time_1",
         time: "06:00 AM",
+        taskKey: "sched_task_1",
         task: "Exercise"
     },
     {
         icon: "🍳",
+        timeKey: "sched_time_2",
         time: "08:30 AM",
+        taskKey: "sched_task_2",
         task: "Breakfast"
     },
     {
         icon: "📚",
+        timeKey: "sched_time_3",
         time: "09:00 AM",
+        taskKey: "sched_task_3",
         task: "Session 1"
     },
     {
         icon: "🍽️",
+        timeKey: "sched_time_4",
         time: "01:00 PM",
+        taskKey: "sched_task_4",
         task: "Lunch"
     },
     {
         icon: "📚",
+        timeKey: "sched_time_5",
         time: "02:00 PM",
+        taskKey: "sched_task_5",
         task: "Session 2"
     },
     {
         icon: "📖",
+        timeKey: "sched_time_6",
         time: "04:00 PM",
+        taskKey: "sched_task_6",
         task: "English Activity"
     },
     {
         icon: "🍟",
+        timeKey: "sched_time_7",
         time: "05:00 PM",
+        taskKey: "sched_task_7",
         task: "Snacks Break"
     },
     {
         icon: "⚽",
+        timeKey: "sched_time_8",
         time: "05:30 PM",
+        taskKey: "sched_task_8",
         task: "Culture Activity"
     },
     {
         icon: "📚",
+        timeKey: "sched_time_9",
         time: "06:30 PM",
+        taskKey: "sched_task_9",
         task: "Session 3"
     },
     {
         icon: "🍽️",
+        timeKey: "sched_time_10",
         time: "08:30 PM",
+        taskKey: "sched_task_10",
         task: "Dinner"
     },
     {
         icon: "🌙",
+        timeKey: "sched_time_11",
         time: "10:30 PM",
+        taskKey: "sched_task_11",
         task: "Lights Out"
     }
 ];
@@ -396,12 +421,19 @@ if (timelineContainer) {
                     ${item.icon}
                 </div>
                 <div class="time-card">
-                    <h4>${item.time}</h4>
-                    <p>${item.task}</p>
+                    <h4 data-i18n="${item.timeKey}">${item.time}</h4>
+                    <p data-i18n="${item.taskKey}">${item.task}</p>
                 </div>
             </div>
             `;
         });
+        if (typeof captureDefaultContent === 'function') {
+            captureDefaultContent();
+        }
+        if (typeof applyTranslations === 'function') {
+            const savedLang = localStorage.getItem('language') || 'en';
+            if (savedLang === 'hi') applyTranslations(savedLang);
+        }
     }
 }
 

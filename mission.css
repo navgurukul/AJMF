@@ -8,6 +8,26 @@
     font-family: 'Poppins', sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+#mission,
+#nf,
+#our-founder,
+#strategic-partner {
+    scroll-margin-top: 140px;
+}
+
+@media screen and (max-width: 1023.98px) {
+    #mission,
+    #nf,
+    #our-founder,
+    #strategic-partner {
+        scroll-margin-top: 96px;
+    }
+}
+
 body {
     background-color: #ffffff;
     color: #333333;
@@ -446,7 +466,27 @@ ul {
     flex-shrink: 0 !important;
 }
 
-.mv-card-body {
+.mv-card-html {
+    scroll-behavior: smooth;
+}
+
+#mission,
+#nf,
+#our-founder,
+#strategic-partner {
+    scroll-margin-top: 140px;
+}
+
+@media screen and (max-width: 1023.98px) {
+    #mission,
+    #nf,
+    #our-founder,
+    #strategic-partner {
+        scroll-margin-top: 96px;
+    }
+}
+
+body {
     flex: 1;
 }
 

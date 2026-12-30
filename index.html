@@ -59,6 +59,8 @@
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="mission.html#mission" data-i18n="nav_mission">Mission & Vision</a></li>
+                        <li><a href="mission.html#our-founder" data-i18n="nav_founder">Our Founder</a></li>
+                        <li><a href="mission.html#strategic-partner" data-i18n="nav_strategic_partner">Strategic Partner</a></li>
                     </ul>
                 </li>
 
@@ -70,8 +72,6 @@
                     <ul class="dropdown-menu">
                         <li><a href="programs.html" data-i18n="nav_programs">Our Programs</a></li>
                         <li><a href="padagogy.html" data-i18n="nav_pedagogy">Pedagogy</a></li>
-                        <li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
-                        <li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                     </ul>
                 </li>
 
@@ -84,6 +84,8 @@
                         <li><a href="gallery.html" data-i18n="nav_gallery">Gallery</a></li>
                         <li><a href="events.html" data-i18n="nav_events">Events</a></li>
                         <li><a href="facility.html" data-i18n="nav_facility">Campus & Facilities</a></li>
+<li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
+<li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                     </ul>
                 </li>
 
@@ -330,8 +332,6 @@
             </div>
         </div>
     </section>
-
-
 
     <!-- WHAT WE DO SECTION (7 LEARNING APPROACHES SLIDER) -->
     <section class="focus-area-section" id="what-we-do"
@@ -689,18 +689,25 @@
         const readBtnText = document.getElementById('readBtnText');
         const readBtnIcon = document.getElementById('readBtnIcon');
 
+        function syncReadBtnText() {
+            if (!readBtnText || !moreContent) return;
+            const isHi = (localStorage.getItem('language') === 'hi');
+            if (moreContent.classList.contains('show')) {
+                readBtnText.textContent = isHi ? 'कम पढ़ें' : 'Read Less';
+                if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-up';
+            } else {
+                readBtnText.textContent = isHi ? 'हमारे बारे में और पढ़ें' : 'Read More About Us';
+                if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-down';
+            }
+        }
+
         if (readBtn && moreContent) {
             readBtn.addEventListener('click', function (e) {
                 e.preventDefault();
                 moreContent.classList.toggle('show');
-                if (moreContent.classList.contains('show')) {
-                    if (readBtnText) readBtnText.textContent = 'Read Less';
-                    if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-up';
-                } else {
-                    if (readBtnText) readBtnText.textContent = 'Read More About Us';
-                    if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-down';
-                }
+                syncReadBtnText();
             });
+            window.addEventListener('ajmfLanguageChange', syncReadBtnText);
         }
 
         // Hero Single Slide & Sound Initialization
@@ -1107,25 +1114,25 @@
                     ]
                 },
                 3: {
-                    title: "केस स्टडीज",
+                    title: "चुनौतियों के माध्यम से सीखना",
                     icon: "fa-solid fa-lightbulb",
-                    description: "केस स्टडीज छात्रों को संगठनों और समुदायों द्वारा सामना की जाने वाली वास्तविक चुनौतियों का विश्लेषण करने की चुनौती देती है। मूल कारणों का विश्लेषण करके, समाधानों का मूल्यांकन करके और सिफारिशें प्रस्तुत करके, शिक्षार्थी पेशेवर वातावरण में आवश्यक विश्लेषणात्मक सोच, रणनीतिक तर्क और व्यावहारिक निर्णय लेने का विकास करते हैं।",
+                    description: "चुनौतियों के माध्यम से सीखना छात्रों को सार्थक समस्याओं को हल करने और हर बाधा से सीखने के लिए प्रोत्साहित करता है। परिदृश्यों का मूल्यांकन करके, नवीन समाधान खोजकर और आलोचनात्मक रूप से सोचकर, शिक्षार्थी लचीलापन, आलोचनात्मक सोच और समस्या-समाधान का आत्मविश्वास विकसित करते हैं।",
                     highlights: [
-                        "वास्तविक दुनिया परिदृश्य विश्लेषण और क्रिटिकल थिंकिंग",
-                        "मूल कारणों की पहचान और रणनीतिक योजना",
-                        "सिम्युलेटेड बाधाओं के तहत व्यावहारिक निर्णय लेना",
-                        "प्रस्तावित समाधानों की प्रस्तुति और रक्षा"
+                        "सार्थक चुनौतियों और व्यावहारिक समस्याओं को स्वीकार करना",
+                        "आलोचनात्मक सोच और रणनीतिक समस्या-समाधान",
+                        "चुनौतियों और रचनात्मक गलतियों से सीखना",
+                        "व्यावहारिक समाधानों के माध्यम से आत्मविश्वास निर्माण"
                     ]
                 },
                 4: {
-                    title: "समूह असाइनमेंट",
+                    title: "समूह अध्ययन",
                     icon: "fa-solid fa-people-group",
-                    description: "समूह असाइनमेंट वास्तविक कार्यस्थलों में टीम की गतिशीलता का अनुकरण करते हैं। छात्र जिम्मेदारियों को विभाजित करते हैं, समयसीमा प्रबंधित करते हैं, व्यक्तिगत योगदानों का विश्लेषण करते हैं और व्यापक परियोजनाएं प्रदान करते हैं। यह सामूहिक जवाबदेही, अनुकूलन क्षमता, संघर्ष समाधान और प्रभावी टीम वर्क स्थापित करता है।",
+                    description: "समूह अध्ययन छात्रों को एक सहायक सहकर्मी वातावरण में सहयोग करने में सक्षम बनाता है। एक साथ अध्ययन करके, ज्ञान साझा करके, विचारों पर चर्चा करके और अकादमिक चुनौतियों को हल करने में एक-दूसरे की मदद करके, छात्र टीम वर्क और संचार कौशल को मजबूत करते हैं।",
                     highlights: [
-                        "कार्यस्थल टीम की गतिशीलता और प्रतिनिधिमंडल का अनुकरण",
-                        "परियोजना प्रबंधन, समय सीमा ट्रैकिंग और मील का पत्थर वितरण",
-                        "संघर्ष समाधान और सहयोगात्मक संश्लेषण",
-                        "गुणवत्तापूर्ण परिणामों के लिए साझा जवाबदेही"
+                        "एक साथ अध्ययन करना और ज्ञान साझा करना",
+                        "विचारों पर चर्चा करना और साथियों को सफल होने में मदद करना",
+                        "सीखने और समस्या-समाधान पर सहयोग करना",
+                        "संचार, सहानुभूति और टीम वर्क कौशल का निर्माण करना"
                     ]
                 },
                 5: {
@@ -1160,10 +1167,13 @@
             const modalHighlights = document.getElementById('learningModalHighlights');
             const readMoreBtns = document.querySelectorAll('.card-read-more-btn');
 
+            let activeLearningCardId = null;
+
             function openLearningModal(id) {
                 const currentLang = localStorage.getItem('language') || 'en';
                 const item = (currentLang === 'hi' && learningDataHi[id]) ? learningDataHi[id] : learningData[id];
                 if (!item || !learningModal) return;
+                activeLearningCardId = id;
 
                 if (modalIcon) {
                     modalIcon.innerHTML = `<i class="${item.icon}"></i>`;
@@ -1191,10 +1201,17 @@
 
             function closeLearningModal() {
                 if (!learningModal) return;
+                activeLearningCardId = null;
                 learningModal.classList.remove('is-active');
                 document.body.style.overflow = '';
                 startAutoSlide();
             }
+
+            window.addEventListener('ajmfLanguageChange', function () {
+                if (activeLearningCardId && learningModal && learningModal.classList.contains('is-active')) {
+                    openLearningModal(activeLearningCardId);
+                }
+            });
 
             readMoreBtns.forEach(btn => {
                 btn.addEventListener('click', function (e) {

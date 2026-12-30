@@ -1,7 +1,7 @@
 // ==========================================================
 // CONTACT US PAGE JAVASCRIPT
 // Handles FAQ accordion toggle & contact form email submission
-// Target recipient: surajsahani@navgurukul.org
+// via secure /api/contact serverless endpoint
 // ==========================================================
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -39,10 +39,16 @@ document.addEventListener('DOMContentLoaded', () => {
     // ---------------- 2. REAL EMAIL FORM SUBMISSION ----------------
     const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('formStatus');
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    let isSubmitting = false;
 
     if (contactForm) {
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
+
+            if (isSubmitting) {
+                return;
+            }
 
             const fullNameInput = document.getElementById('fullName');
             const emailInput = document.getElementById('email');
@@ -53,12 +59,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const fullName = fullNameInput?.value.trim() || '';
             const email = emailInput?.value.trim() || '';
-            const phone = phoneInput?.value.trim() || 'N/A';
-            const subject = subjectInput?.value.trim() || 'General Inquiry';
+            const phone = phoneInput?.value.trim() || '';
+            const subject = subjectInput?.value.trim() || '';
             const message = messageInput?.value.trim() || '';
             const currentLang = localStorage.getItem('language') || 'en';
 
-            // Validation
+            // Validation for required fields and email format
             if (!fullName || !email || !message) {
                 if (formStatus) {
                     formStatus.style.color = '#ef4444';
@@ -66,10 +72,25 @@ document.addEventListener('DOMContentLoaded', () => {
                         ? 'कृपया सभी आवश्यक फ़ील्ड (*) भरें।'
                         : 'Please fill in all required fields (*).';
                 }
+                if (!fullName && fullNameInput) fullNameInput.focus();
+                else if (!email && emailInput) emailInput.focus();
+                else if (!message && messageInput) messageInput.focus();
                 return;
             }
 
-            // Disable button and give loading feedback
+            if (!emailRegex.test(email)) {
+                if (formStatus) {
+                    formStatus.style.color = '#ef4444';
+                    formStatus.textContent = (currentLang === 'hi')
+                        ? 'कृपया एक मान्य ईमेल पता दर्ज करें।'
+                        : 'Please enter a valid email address.';
+                }
+                if (emailInput) emailInput.focus();
+                return;
+            }
+
+            // Lock form & show loading feedback
+            isSubmitting = true;
             const originalBtnHTML = submitBtn ? submitBtn.innerHTML : '';
             if (submitBtn) {
                 submitBtn.disabled = true;
@@ -87,27 +108,24 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             try {
-                const response = await fetch('https://formsubmit.co/ajax/surajsahani@navgurukul.org', {
+                const response = await fetch('/api/contact', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
                         'Accept': 'application/json'
                     },
                     body: JSON.stringify({
-                        name: fullName,
+                        fullName: fullName,
                         email: email,
                         phone: phone,
                         subject: subject,
-                        message: message,
-                        _subject: `New Contact Message from ${fullName} - AJMF Website`,
-                        _template: 'table',
-                        _captcha: 'false'
+                        message: message
                     })
                 });
 
                 const result = await response.json().catch(() => ({}));
 
-                if (response.ok || result.success === "true" || result.success === true) {
+                if (response.ok && result.success === true) {
                     if (formStatus) {
                         formStatus.style.color = '#16a34a';
                         formStatus.textContent = (currentLang === 'hi')
@@ -127,6 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         : 'Unable to send your message. Please try again later.';
                 }
             } finally {
+                isSubmitting = false;
                 if (submitBtn) {
                     submitBtn.disabled = false;
                     submitBtn.style.opacity = '1';

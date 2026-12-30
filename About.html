@@ -59,6 +59,8 @@
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="mission.html#mission" data-i18n="nav_mission">Mission & Vision</a></li>
+                        <li><a href="mission.html#our-founder" data-i18n="nav_founder">Our Founder</a></li>
+                        <li><a href="mission.html#strategic-partner" data-i18n="nav_strategic_partner">Strategic Partner</a></li>
                     </ul>
                 </li>
 
@@ -70,8 +72,6 @@
                     <ul class="dropdown-menu">
                         <li><a href="programs.html" data-i18n="nav_programs">Our Programs</a></li>
                         <li><a href="padagogy.html" data-i18n="nav_pedagogy">Pedagogy</a></li>
-                        <li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
-                        <li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                     </ul>
                 </li>
 
@@ -84,6 +84,8 @@
                         <li><a href="gallery.html" data-i18n="nav_gallery">Gallery</a></li>
                         <li><a href="events.html" data-i18n="nav_events">Events</a></li>
                         <li><a href="facility.html" data-i18n="nav_facility">Campus & Facilities</a></li>
+<li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
+<li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                     </ul>
                 </li>
 
@@ -381,7 +383,7 @@
             <div class="ajmf-section-tagline" data-i18n="legacy_numbers">A legacy of impact that lasts </div>
             <h2 class="ajmf-section-title" data-i18n="impact_that_lasts">Creating <span
                     class="highlight-orange">Impact</span> That Lasts</h2>
-                    <p>Inspired by Anish's values, the Foundation turns remembrance into action by creating opportunities for young people to learn, grow and build confident futures.</p>
+                    <p data-i18n="about_impact_desc">Inspired by Anish's values, the Foundation turns remembrance into action by creating opportunities for young people to learn, grow and build confident futures.</p>
         </div>
 
         <!-- 4 IMPACT ITEMS IN ONE ROW (DESKTOP) WITH SUBTLE DIVIDERS -->
@@ -522,7 +524,7 @@
         <div class="about-vision-content-left">
             <span class="about-vision-tag" data-i18n="carrying_forward_tag">CARRYING FORWARD HIS VISION</span>
 
-            <h3 class="about-vision-title">
+            <h3 class="about-vision-title" data-i18n="about_vision_title">
                 From Passion to Purpose. From Purpose to Opportunity.
             </h3>
 
@@ -587,19 +589,25 @@
         const journeyBtnText = document.getElementById('journeyBtnText');
         const journeyBtnIcon = document.getElementById('journeyBtnIcon');
 
+        function syncJourneyBtnText() {
+            if (!journeyBtnText || !extraInfoText) return;
+            const isHi = (localStorage.getItem('language') === 'hi');
+            if (extraInfoText.classList.contains('show')) {
+                journeyBtnText.textContent = isHi ? 'कम पढ़ें' : 'Read Less';
+                if (journeyBtnIcon) journeyBtnIcon.className = 'fas fa-chevron-up';
+            } else {
+                journeyBtnText.textContent = isHi ? 'और पढ़ें' : 'Read More';
+                if (journeyBtnIcon) journeyBtnIcon.className = 'fas fa-chevron-down';
+            }
+        }
+
         if (journeyReadMoreBtn && extraInfoText) {
             journeyReadMoreBtn.addEventListener('click', function (e) {
                 e.preventDefault();
                 extraInfoText.classList.toggle('show');
-                const isHi = (localStorage.getItem('language') === 'hi');
-                if (extraInfoText.classList.contains('show')) {
-                    if (journeyBtnText) journeyBtnText.textContent = isHi ? 'कम पढ़ें' : 'Read Less';
-                    if (journeyBtnIcon) journeyBtnIcon.className = 'fas fa-chevron-up';
-                } else {
-                    if (journeyBtnText) journeyBtnText.textContent = isHi ? 'और पढ़ें' : 'Read More';
-                    if (journeyBtnIcon) journeyBtnIcon.className = 'fas fa-chevron-down';
-                }
+                syncJourneyBtnText();
             });
+            window.addEventListener('ajmfLanguageChange', syncJourneyBtnText);
         }
     });
 </script>

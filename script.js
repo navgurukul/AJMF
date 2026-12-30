@@ -325,9 +325,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const modalResp = document.getElementById('modalResponsibilities');
     const modalImg = document.getElementById('modalImg');
 
+    let activeCouncilId = null;
+
     function openModal(id) {
         const item = councilData.find(c => c.id === parseInt(id));
         if (!item || !modal) return;
+        activeCouncilId = item.id;
 
         const currentLang = localStorage.getItem('language') || 'en';
         const isHi = (currentLang === 'hi');
@@ -358,9 +361,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function closeModal() {
         if (!modal) return;
+        activeCouncilId = null;
         modal.classList.remove('is-open');
         document.body.style.overflow = '';
     }
+
+    window.addEventListener('ajmfLanguageChange', () => {
+        if (activeCouncilId && modal && modal.classList.contains('is-open')) {
+            openModal(activeCouncilId);
+        }
+    });
 
     viewBtns.forEach(btn => {
         btn.addEventListener('click', (e) => {
