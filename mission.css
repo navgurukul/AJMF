@@ -897,9 +897,15 @@ New
 
 .partner-card h2,
 .journey-card h2 {
-    font-size: 36px;
+    font-size: 30px;
     color: #031b4e;
-    margin-bottom: 25px;
+    margin-bottom: 16px;
+}
+
+.partner-card h3 {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #031b4e;
 }
 
 .partner-content {
@@ -916,9 +922,14 @@ New
 .partner-content p,
 .journey-card p {
     color: #555555;
-    font-size: 22px;
-    line-height: 1.6;
-    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 14px;
+}
+
+.partner-card .stat-highlight-box h2 {
+    font-size: 28px;
+    margin-bottom: 4px;
 }
 
 .journey-card ul {

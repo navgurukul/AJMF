@@ -22,7 +22,7 @@
                 </div>
 
                 <p class="foundation-text" data-i18n="home_footer_foundation_text">
-                   Empowering young minds through educatio, skill development
+                    Empowering young minds through education, skill development and pathways to aspirational careers.
                 </p>
 
                 <div class="social-icons">
@@ -117,7 +117,7 @@
                 <span data-i18n="footer_rights">All Rights Reserved.</span>
             </p>
             <p data-i18n="footer_tagline">
-            Designed by Navgurukul Team and <br>Students of AJMF Pune Campus
+            Designed by NavGurukul Team and <br>Students of AJMF Pune Campus
             </p>
         </div>
     </footer>`.trim();

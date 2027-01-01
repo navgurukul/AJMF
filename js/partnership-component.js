@@ -20,7 +20,7 @@
             <!-- RIGHT BOTANICAL & HANDWRITTEN ACCENTS -->
 
             <div class="values-script-right" style="top: 40px; right: 10px; z-index: 2;">
-                <span>Better<br>Futures<br>Together</span>
+                <span data-i18n="partner_better_futures">Better<br>Futures<br>Together</span>
                 <span class="accent-stroke"></span>
             </div>
 

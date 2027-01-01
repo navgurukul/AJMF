@@ -154,7 +154,8 @@ const server = http.createServer((req, res) => {
 
         res.writeHead(200, {
             'Content-Type': contentType,
-            'Content-Length': stats.size
+            'Content-Length': stats.size,
+            'Cache-Control': 'no-store'
         });
         fs.createReadStream(filePath).pipe(res);
     });

@@ -213,6 +213,13 @@ function applyTranslations(lang, isInitialLoad = false) {
             return;
         }
         const key = el.getAttribute('data-i18n');
+        // Never overwrite manually edited hero slide HTML with stale dictionary text
+        if (el.closest('.hero-slide') && translations.en && translations.en[key] !== undefined) {
+            const norm = function (s) { return String(s || '').replace(/\s+/g, ' ').trim(); };
+            if (norm(defaultI18nHtml.get(el)) !== norm(translations.en[key])) {
+                return;
+            }
+        }
         if (dict[key] !== undefined && dict[key] !== null) {
             updateElementTextPreservingIcons(el, dict[key]);
         }
