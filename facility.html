@@ -9,10 +9,6 @@
     <link rel="shortcut icon" type="image/jpeg" href="logo.jpeg">
     <title>Campus & Facilities - Anish Jadhav Memorial Foundation</title>
 
-    <link rel="stylesheet" href="facility.css">
-    <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="footer.css">
-
     <!-- Google Fonts -->
     <link
         href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap"
@@ -20,7 +16,12 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="footer.css">
     <link rel="stylesheet" href="About.css">
+    <link rel="stylesheet" href="facility.css">
+    <link rel="stylesheet" href="css/partnership-component.css">
 </head>
 
 <body>
@@ -64,8 +65,10 @@
                             <span data-i18n="nav_home">Home</span> <i class="fa-solid fa-chevron-down"></i>
                         </a>
                         <ul class="dropdown-menu">
-                            <li><a href="mission.html#mission" data-i18n="nav_mission">Mission & Vision</a></li>
-                        </ul>
+                        <li><a href="mission.html#mission" data-i18n="nav_mission">Mission & Vision</a></li>
+                        <li><a href="mission.html#our-founder" data-i18n="nav_founder">Our Founder</a></li>
+                        <li><a href="mission.html#strategic-partner" data-i18n="nav_strategic_partner">Strategic Partner</a></li>
+                    </ul>
                     </li>
 
                     <!-- ACADEMICS -->
@@ -76,8 +79,6 @@
                         <ul class="dropdown-menu">
                             <li><a href="programs.html" data-i18n="nav_programs">Our Programs</a></li>
                             <li><a href="padagogy.html" data-i18n="nav_pedagogy">Pedagogy</a></li>
-                            <li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
-                            <li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                         </ul>
                     </li>
 
@@ -91,6 +92,8 @@
                             <li><a href="gallery.html" data-i18n="nav_gallery">Gallery</a></li>
                             <li><a href="events.html" data-i18n="nav_events">Events</a></li>
                             <li><a href="facility.html" data-i18n="nav_facility">Campus & Facilities</a></li>
+<li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
+<li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                         </ul>
                     </li>
 
@@ -144,16 +147,18 @@
                             <span data-i18n="explore_facilities_btn">Explore Our Facilities</span> <i
                                 class="fa-solid fa-arrow-right"></i>
                         </a>
-                        <div class="hero-script-annotation">
-                            <span>Better Resources<br>Brighter Future</span>
-                        </div>
                     </div>
                 </div>
-                <div class="hero-right-media">
+                <div class="hero-center-media">
                     <div class="hero-image-frame">
                         <img src="building.jpeg" alt="AJMF Campus Building">
                     </div>
                     <img src="12_left_botanical_decor.png" alt="Leaves" class="hero-leaf-backdrop">
+                </div>
+                <div class="hero-right-annotation">
+                    <div class="hero-script-annotation">
+                        <span data-i18n="fac_hero_annotation">Better Resources<br>Brighter Future</span>
+                    </div>
                 </div>
             </div>
         </section>
@@ -324,15 +329,11 @@
                 <!-- CALLOUT BANNER CARD -->
                 <div class="callout-card-item">
                     <div class="callout-script-heading">
-                        <span>More<br>Than Just<br>Education</span>
+                        <span data-i18n="fac_callout_script">More<br>Than Just<br>Education</span>
                     </div>
                     <div class="callout-icon-sketch">
                         <i class="fa-solid fa-graduation-cap"></i>
                     </div>
-                    <button id="calloutViewAllBtn" class="btn-primary-orange" type="button">
-                        <span data-i18n="view_all_facilities">View All Facilities</span> <i
-                            class="fa-solid fa-arrow-right"></i>
-                    </button>
                 </div>
             </div>
 
@@ -354,8 +355,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-bed"></i></div>
-                            <h3 class="card-title-text">Student Accommodation</h3>
-                            <p class="card-desc-text">Safe and comfortable residential dormitories capable of housing
+                            <h3 class="card-title-text" data-i18n="fac7_title">Student Accommodation</h3>
+                            <p class="card-desc-text" data-i18n="fac7_desc">Safe and comfortable residential dormitories capable of housing
                                 150 students, along with dedicated accommodation for instructors.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -377,8 +378,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-utensils"></i></div>
-                            <h3 class="card-title-text">Kitchen & Dining</h3>
-                            <p class="card-desc-text">Hygienic, fully functional industrial-grade kitchen and spacious
+                            <h3 class="card-title-text" data-i18n="fac8_title">Kitchen & Dining</h3>
+                            <p class="card-desc-text" data-i18n="fac8_desc">Hygienic, fully functional industrial-grade kitchen and spacious
                                 dining hall serving nutritious, balanced meals three times daily.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -399,8 +400,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-solar-panel"></i></div>
-                            <h3 class="card-title-text">Eco-Friendly Infra</h3>
-                            <p class="card-desc-text">Committed to sustainability with Sewage Treatment Plant (STP),
+                            <h3 class="card-title-text" data-i18n="fac9_title">Eco-Friendly Infra</h3>
+                            <p class="card-desc-text" data-i18n="fac9_desc">Committed to sustainability with Sewage Treatment Plant (STP),
                                 Solar Power generation, and Rainwater Harvesting.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -415,8 +416,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-video"></i></div>
-                            <h3 class="card-title-text">CCTV Surveillance</h3>
-                            <p class="card-desc-text">Comprehensive 24/7 security monitoring with 64 HD CCTV cameras
+                            <h3 class="card-title-text" data-i18n="fac10_title">CCTV Surveillance</h3>
+                            <p class="card-desc-text" data-i18n="fac10_desc">Comprehensive 24/7 security monitoring with 64 HD CCTV cameras
                                 covering all indoor and outdoor campus areas.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -431,8 +432,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-shield-halved"></i></div>
-                            <h3 class="card-title-text">24/7 Security Guards</h3>
-                            <p class="card-desc-text">Round-the-clock professional security staff stationed at all gates
+                            <h3 class="card-title-text" data-i18n="fac11_title">24/7 Security Guards</h3>
+                            <p class="card-desc-text" data-i18n="fac11_desc">Round-the-clock professional security staff stationed at all gates
                                 and entry points for student safety.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -447,8 +448,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-droplet"></i></div>
-                            <h3 class="card-title-text">Water Softener Plant</h3>
-                            <p class="card-desc-text">Advanced water softening treatment facility ensuring soft, clean,
+                            <h3 class="card-title-text" data-i18n="fac12_title">Water Softener Plant</h3>
+                            <p class="card-desc-text" data-i18n="fac12_desc">Advanced water softening treatment facility ensuring soft, clean,
                                 and gentle water supply for campus utilities.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -463,8 +464,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-recycle"></i></div>
-                            <h3 class="card-title-text">Sewage Treatment Plant</h3>
-                            <p class="card-desc-text">Zero-discharge eco-friendly sewage treatment plant recycling
+                            <h3 class="card-title-text" data-i18n="fac13_title">Sewage Treatment Plant</h3>
+                            <p class="card-desc-text" data-i18n="fac13_desc">Zero-discharge eco-friendly sewage treatment plant recycling
                                 wastewater for campus greenery and gardening.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -479,8 +480,8 @@
                         </div>
                         <div class="card-body-content">
                             <div class="card-icon-badge"><i class="fas fa-glass-water"></i></div>
-                            <h3 class="card-title-text">RO Water Plant</h3>
-                            <p class="card-desc-text">High-capacity commercial Reverse Osmosis water purification unit
+                            <h3 class="card-title-text" data-i18n="fac14_title">RO Water Plant</h3>
+                            <p class="card-desc-text" data-i18n="fac14_desc">High-capacity commercial Reverse Osmosis water purification unit
                                 for 100% safe drinking water across campus.</p>
                             <div class="card-arrow-btn"><i class="fas fa-arrow-right"></i></div>
                         </div>
@@ -491,45 +492,9 @@
             <!-- VIEW MORE BUTTON CONTAINER -->
             <div class="view-more-container">
                 <button id="toggleFacilitiesBtn" class="btn-view-more" type="button">
-                    <span id="viewMoreBtnText">View More</span>
+                    <span id="viewMoreBtnText" data-i18n="view_more">View More</span>
                     <i id="viewMoreBtnIcon" class="fa-solid fa-chevron-down"></i>
                 </button>
-            </div>
-        </section>
-
-        <!-- ================= SECTION 3: OUR IMPACT ================= -->
-        <section class="impact-outer-container">
-            <div class="impact-navy-panel">
-                <span class="impact-tag" data-i18n="impact_tag">OUR IMPACT</span>
-                <h2 class="impact-title" data-i18n="impact_title">Stronger Together.<br>Greater Impact.</h2>
-                <p class="impact-desc" data-i18n="impact_desc">Working together with NavGurukul to empower youth through
-                    industry-relevant education, technology and career-focused learning.</p>
-                <a href="partnership.html" class="btn-navy-outline">
-                    <span data-i18n="explore_partnership">Explore Our Partnership</span> <i
-                        class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-            <div class="impact-metrics-panel">
-                <div class="metric-stat-item">
-                    <div class="metric-icon-circle"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <div class="metric-number">800+</div>
-                    <div class="metric-label" data-i18n="stat_students">Students Supported</div>
-                </div>
-                <div class="metric-stat-item">
-                    <div class="metric-icon-circle"><i class="fa-solid fa-user-group"></i></div>
-                    <div class="metric-number">7+</div>
-                    <div class="metric-label" data-i18n="stat_programs">Programs Conducted</div>
-                </div>
-                <div class="metric-stat-item">
-                    <div class="metric-icon-circle"><i class="fa-solid fa-handshake"></i></div>
-                    <div class="metric-number">10+</div>
-                    <div class="metric-label" data-i18n="stat_partners">Partner Organizations</div>
-                </div>
-                <div class="metric-stat-item">
-                    <div class="metric-icon-circle"><i class="fa-solid fa-trophy"></i></div>
-                    <div class="metric-number">25+</div>
-                    <div class="metric-label" data-i18n="stat_events">Events Conducted</div>
-                </div>
             </div>
         </section>
 
@@ -553,111 +518,13 @@
             </div>
         </section>
 
+    
+    <div data-shared-partnership></div>
+
     </main>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-        <div class="footer-container">
-
-            <!-- Column 1 -->
-            <div class="footer-col foundation">
-                <div class="logo-box">
-                    <img src="logo.jpeg" alt="AJMF Logo">
-                    <div class="footer-logo-content">
-                        <h2>Anish Jadhav <br> Memorial Foundation</h2>
-                        <p>EDUCATE • EMPOWER • ELEVATE</p>
-                    </div>
-                </div>
-
-                <p class="foundation-text" data-i18n="footer_foundation_text">
-                    Empowering young minds through education,
-                    research and community support.
-                </p>
-
-                <div class="social-icons">
-                    <a href="https://www.facebook.com/anishjmf" target="_blank" rel="noopener noreferrer"
-                        aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://www.instagram.com/explore/locations/112795623857018/anish-jadhav-memorial-foundation/"
-                        target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i
-                            class="fab fa-instagram"></i></a>
-                    <a href="https://www.linkedin.com/posts/brigadier-dr-kishor-jadhav-ph-d-97a3934b_anish-jadhav-memorial-foundation-skilling-activity-7180232279640719360-Uw2g/"
-                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-                            class="fab fa-linkedin-in"></i></a>
-                    <a href="https://www.youtube.com/@AnishJadhavMemorialFoundation" target="_blank"
-                        rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                </div>
-            </div>
-
-            <!-- Column 2 -->
-            <div class="footer-col">
-                <h3 data-i18n="footer_quick_links">Quick Links</h3>
-                <ul>
-                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
-                    <li><a href="About.html" data-i18n="nav_about">About Anish</a></li>
-                    <li><a href="programs.html" data-i18n="nav_academics">Academics</a></li>
-                    <li><a href="gallery.html" data-i18n="nav_studentlife">Student Life</a></li>
-                    <li><a href="contact.html" data-i18n="nav_contact">Contact Us</a></li>
-                </ul>
-            </div>
-
-            <!-- Column 3 -->
-            <div class="footer-col">
-                <h3 data-i18n="nav_programs">Our Programs</h3>
-                <ul>
-                    <li><a href="programs.html#school-of-programming" data-i18n="prog_sop">School of Programming</a>
-                    </li>
-                    <li><a href="programs.html#school-of-business" data-i18n="prog_sob">School of Business</a></li>
-                    <li><a href="programs.html#school-of-finance" data-i18n="prog_sof">School of Finance</a></li>
-                    <li><a href="programs.html#school-of-education" data-i18n="prog_soe">School of Education</a></li>
-                    <li><a href="programs.html#school-of-second-chance" data-i18n="prog_sosc">School of Second
-                            Chance</a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Column 4 -->
-            <div class="footer-col contact">
-                <h3 data-i18n="nav_contact">Contact Us</h3>
-                <p>
-                    <i class="fas fa-map-marker-alt"></i>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Anish+Jadhav+Memorial+Foundation+JW3M%2BC7+Gharukul+Properties+Survey+No.+60%2F1+Pathare+Wasti+Lohegaon+Pune+Maharashtra+411047+India"
-                        target="_blank" rel="noopener noreferrer">
-                        Anish Jadhav Memorial Foundation<br>
-                        JW3M+C7, Gharukul Properties,<br>
-                        Survey No. 60/1, Pathare Wasti,<br>
-                        Lohegaon, Pune,<br>
-                        Maharashtra 411047, India
-                    </a>
-                </p>
-                <p>
-                    <i class="fas fa-phone-alt"></i>
-                    <a href="tel:+919906155699">+91 99061 55699</a>
-                </p>
-                <p>
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:info@anishjadhavmemorialfoundation.org">info@anishjadhavmemorialfoundation.org</a>
-                </p>
-                <p>
-                    <i class="fas fa-globe"></i>
-                    <a href="http://anishjadhavmemorialfoundation.org/" target="_blank" rel="noopener noreferrer">
-                        anishjadhavmemorialfoundation.org
-                    </a>
-                </p>
-            </div>
-
-
-        </div>
-
-        <div class="footer-bottom">
-            <p>
-                © 2026 Anish Jadhav Memorial Foundation.
-                <span data-i18n="footer_rights">All Rights Reserved.</span>
-            </p>
-            <p data-i18n="footer_tagline">
-                Designed with ❤️ for a better tomorrow
-            </p>
-        </div>
-    </footer>
+    <div data-shared-footer></div>
 
     <!-- ================= FACILITY IMAGE LIGHTBOX MODAL ================= -->
     <div class="facility-lightbox-modal" id="facilityLightbox" aria-hidden="true" role="dialog">
@@ -669,6 +536,8 @@
             <div class="facility-lightbox-caption" id="lightboxCaption"></div>
         </div>
     </div>
+<script src="js/partnership-component.js"></script>
+<script src="js/footer-component.js"></script>
 
     <script src="js/translations.js"></script>
     <script src="js/language.js"></script>
@@ -680,35 +549,29 @@
             const wrapper = document.getElementById('newFacilitiesWrapper');
             const btnText = document.getElementById('viewMoreBtnText');
             const btnIcon = document.getElementById('viewMoreBtnIcon');
-            const calloutBtn = document.getElementById('calloutViewAllBtn');
+
+            function syncViewMoreText() {
+                if (!wrapper || !btnText) return;
+                const isHi = (localStorage.getItem('language') === 'hi');
+                if (wrapper.classList.contains('expanded')) {
+                    btnText.textContent = isHi ? 'कम देखें' : 'View Less';
+                    if (btnIcon) btnIcon.className = 'fa-solid fa-chevron-up';
+                } else {
+                    btnText.textContent = isHi ? 'और देखें' : 'View More';
+                    if (btnIcon) btnIcon.className = 'fa-solid fa-chevron-down';
+                }
+            }
 
             function toggleFacilities() {
                 if (wrapper) {
-                    const isExpanded = wrapper.classList.contains('expanded');
-                    if (isExpanded) {
-                        wrapper.classList.remove('expanded');
-                        if (btnText) btnText.textContent = 'View More';
-                        if (btnIcon) btnIcon.className = 'fa-solid fa-chevron-down';
-                    } else {
-                        wrapper.classList.add('expanded');
-                        if (btnText) btnText.textContent = 'View Less';
-                        if (btnIcon) btnIcon.className = 'fa-solid fa-chevron-up';
-                    }
+                    wrapper.classList.toggle('expanded');
+                    syncViewMoreText();
                 }
             }
 
             if (toggleBtn) {
                 toggleBtn.addEventListener('click', toggleFacilities);
-            }
-
-            if (calloutBtn) {
-                calloutBtn.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    if (wrapper && !wrapper.classList.contains('expanded')) {
-                        toggleFacilities();
-                    }
-                    wrapper.scrollIntoView({ behavior: 'smooth' });
-                });
+                window.addEventListener('ajmfLanguageChange', syncViewMoreText);
             }
         });
     </script>

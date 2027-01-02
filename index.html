@@ -21,6 +21,7 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/partnership-component.css">
 </head>
 
 <!---  HEADER  --->
@@ -58,6 +59,8 @@
                     </a>
                     <ul class="dropdown-menu">
                         <li><a href="mission.html#mission" data-i18n="nav_mission">Mission & Vision</a></li>
+                        <li><a href="mission.html#our-founder" data-i18n="nav_founder">Our Founder</a></li>
+                        <li><a href="mission.html#strategic-partner" data-i18n="nav_strategic_partner">Strategic Partner</a></li>
                     </ul>
                 </li>
 
@@ -69,8 +72,6 @@
                     <ul class="dropdown-menu">
                         <li><a href="programs.html" data-i18n="nav_programs">Our Programs</a></li>
                         <li><a href="padagogy.html" data-i18n="nav_pedagogy">Pedagogy</a></li>
-                        <li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
-                        <li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                     </ul>
                 </li>
 
@@ -83,6 +84,8 @@
                         <li><a href="gallery.html" data-i18n="nav_gallery">Gallery</a></li>
                         <li><a href="events.html" data-i18n="nav_events">Events</a></li>
                         <li><a href="facility.html" data-i18n="nav_facility">Campus & Facilities</a></li>
+<li><a href="campusled.html" data-i18n="nav_campusled">Student-Led Campus</a></li>
+<li><a href="A_day.html" data-i18n="nav_aday">A Day At Campus</a></li>
                     </ul>
                 </li>
 
@@ -139,58 +142,68 @@
 <main>
 
     <section class="hero-slider-section">
-        <!-- Persistent YouTube Background Video Player -->
-        <div class="hero-video-bg-container" id="heroVideoBgContainer">
-            <div class="hero-video-wrapper">
-                <iframe id="heroBgVideoIframe"
-                    src="https://www.youtube.com/embed/MuvRV_MyX5I?enablejsapi=1&autoplay=1&mute=1&controls=0&showinfo=0&rel=0&loop=1&playlist=MuvRV_MyX5I&modestbranding=1&playsinline=1&iv_load_policy=3&disablekb=1&fs=0&vq=hd1080&hd=1"
-                    title="Anish Jadhav Memorial Foundation Background Video"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
-            </div>
-            <div class="hero-bg-overlay"></div>
+        <!-- Background HD YouTube Video -->
+        <div class="hero-video-bg-wrapper">
+            <iframe id="heroYoutubeBg" class="hero-youtube-bg"
+                src="https://www.youtube.com/embed/MuvRV_MyX5I?enablejsapi=1&autoplay=1&mute=1&controls=0&loop=1&playlist=MuvRV_MyX5I&playsinline=1&rel=0&disablekb=1&modestbranding=1&vq=hd1080"
+                title="AJMF Hero Background Video" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="slide-overlay"></div>
         </div>
+
+        <!-- Hero Sound ON/OFF Toggle Button (Right Side) -->
+        <button type="button" class="hero-sound-btn" id="heroSoundBtn" aria-label="Unmute Sound">
+            <i class="fa-solid fa-volume-xmark" id="heroSoundIcon"></i>
+        </button>
 
         <div class="hero-slider-track">
 
             <!-- SLIDE 1 -->
             <div class="hero-slide active">
+                <div class="slide-bg slide1-bg">
+                    <div class="slide-overlay"></div>
+                </div>
                 <div class="container hero-container">
                     <div class="slide-content">
                         <h1 class="slide-title" data-i18n="slide1_title">Empowering Every Child Through Education</h1>
-                        <p class="slide-description" data-i18n="slide1_desc">
-                            Anish Jadhav Memorial Foundation is a non-profit
-                            organization working to provide quality education, skills and opportunities to children from
-                            underserved communities.
+                        <p class="slide-description" data-i18n="slide1_desc" >
+                           Anish Jadhav Memorial Foundation is a non-profit organization dedicated to empowering underprivileged youth through immersive residential learning, industry-relevant skills, leadership development, and career pathways that foster confidence, self-reliance, and meaningful futures.
                         </p>
-                        <div class="slide-features">
+                        <div class="slide-features slide1-features">
                             <div class="feature-item">
                                 <div class="feature-icon"><i class="fa-solid fa-book-open"></i></div>
                                 <div class="feature-text">
                                     <h4 data-i18n="slide1_feat1_title">Education</h4>
-                                    <p data-i18n="slide1_feat1_desc">Providing access to quality learning.</p>
+                                    <p data-i18n="slide1_feat1_desc">Future-ready, quality learning.</p>
                                 </div>
                             </div>
                             <div class="feature-item">
                                 <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
                                 <div class="feature-text">
                                     <h4 data-i18n="slide1_feat2_title">Empowerment</h4>
-                                    <p data-i18n="slide1_feat2_desc">Building confidence and life skills.</p>
+                                    <p data-i18n="slide1_feat2_desc">Building confidence, life skills, and leadership.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
+                                <div class="feature-text">
+                                    <h4 data-i18n="slide1_feat_opp_title">Opportunity</h4>
+                                    <p data-i18n="slide1_feat_opp_desc">Pathways to meaningful careers and self-reliance.</p>
                                 </div>
                             </div>
                             <div class="feature-item">
                                 <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
                                 <div class="feature-text">
                                     <h4 data-i18n="slide1_feat3_title">Community</h4>
-                                    <p data-i18n="slide1_feat3_desc">Creating a stronger and inclusive society.</p>
+                                    <p data-i18n="slide1_feat3_desc">Strengthening communities through education and opportunity.</p>
                                 </div>
                             </div>
                         </div>
                         <div class="slide-cta">
-                            <button type="button" class="hero-btn btn-outline js-open-hero-video" id="watchHereBtn" style="cursor: pointer;">
-                                <i class="fa-regular fa-circle-play"></i> <span data-i18n="watch_here">Watch Here</span>
+                            <button type="button" class="hero-btn btn-outline watch-full-video-trigger"
+                                id="slide1WatchVideoBtn">
+                                <i class="fa-solid fa-circle-play"></i> <span data-i18n="slide1_btn">Watch More</span>
                             </button>
                         </div>
                     </div>
@@ -199,40 +212,49 @@
 
             <!-- SLIDE 2 -->
             <div class="hero-slide">
+                <div class="slide-bg slide1-bg">
+                    <div class="slide-overlay"></div>
+                </div>
                 <div class="container hero-container">
                     <div class="slide-content">
                         <h1 class="slide-title" data-i18n="slide2_title">Learning Beyond the Classroom</h1>
                         <p class="slide-description" data-i18n="slide2_desc">
-                            Our programs focus on education, digital literacy, life skills, and career readiness.
-                            Through workshops, mentorship, and partnerships, we help students build confidence and
-                            prepare for a brighter future.
+                            Our programmes blend academic learning, digital literacy, life skills, mentorship, and leadership development to prepare underprivileged youth for meaningful careers and lifelong success. Through immersive residential learning, students build confidence, character, and career readiness.
                         </p>
-                        <div class="slide-features">
+                        <div class="slide-features slide1-features">
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-laptop"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-book-open"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_digital_title">Digital Learning</h4>
-                                    <p data-i18n="card_digital_desc">Building skills for the digital world.</p>
+                                    <h4 data-i18n="slide2_feat1_title">Digital Learning</h4>
+                                    <p data-i18n="slide2_feat1_desc">Building future-ready skills for a digital world.</p>
                                 </div>
                             </div>
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_mentorship_title">Mentorship</h4>
-                                    <p data-i18n="card_mentorship_desc">Guiding students every step of the way.</p>
+                                    <h4 data-i18n="slide2_feat2_title">Mentorship</h4>
+                                    <p data-i18n="slide2_feat2_desc">Guidance that supports personal and professional growth.</p>
                                 </div>
                             </div>
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_lifeskills_title">Life Skills</h4>
-                                    <p data-i18n="card_lifeskills_desc">Empowering students for real life success.</p>
+                                    <h4 data-i18n="slide2_feat3_title">Life Skills</h4>
+                                    <p data-i18n="slide2_feat3_desc">Developing confidence, communication, and resilience for lifelong success.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                                <div class="feature-text">
+                                    <h4 data-i18n="slide2_feat4_title">Community</h4>
+                                    <p data-i18n="slide2_feat4_desc">Strengthening communities through education and opportunity.</p>
                                 </div>
                             </div>
                         </div>
                         <div class="slide-cta">
-                            <button type="button" class="hero-btn btn-outline js-open-hero-video" id="watchSlide2VideoBtn" style="cursor: pointer;">
-                                <i class="fa-regular fa-circle-play"></i> <span data-i18n="watch_here">Watch Here</span>
+                            <button type="button" class="hero-btn btn-outline watch-full-video-trigger"
+                                id="slide2WatchVideoBtn">
+                                <i class="fa-solid fa-circle-play"></i> <span data-i18n="slide2_btn">Watch More</span>
                             </button>
                         </div>
                     </div>
@@ -241,42 +263,45 @@
 
             <!-- SLIDE 3 -->
             <div class="hero-slide">
+                <div class="slide-bg slide1-bg">
+                    <div class="slide-overlay"></div>
+                </div>
                 <div class="container hero-container">
                     <div class="slide-content">
                         <h1 class="slide-title" data-i18n="slide3_title">Creating Meaningful Change Together</h1>
                         <p class="slide-description" data-i18n="slide3_desc">
-                            With the support of volunteers, donors, and partner organizations, Anish Jadhav Memorial
-                            Foundation has reached hundreds of students through educational programs, community events,
-                            and skill development initiatives.
+                            With the support of volunteers, donors, and partner organizations, Anish Jadhav Memorial foundation empowers underprivileged youth through education, future-ready skill development, and career opportunities, creating lasting impact that extends beyond individuals to families and communities.
                         </p>
-                        <div class="slide-features">
+                        <div class="slide-features slide1-features">
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-user-group"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-book-open"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_students_impacted">Students Impacted</h4>
-                                    <p data-i18n="card_students_desc">Hundreds of students empowered.</p>
+                                    <h4 data-i18n="slide3_feat1_title">Youth Empowered</h4>
+                                    <p data-i18n="slide3_feat1_desc">Hundreds of students empowered through learning, skills, and career opportunities.</p>
                                 </div>
                             </div>
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_events_activities">Events & Activities</h4>
-                                    <p data-i18n="card_events_desc">Workshops, drives & awareness programs.</p>
+                                    <h4 data-i18n="slide3_feat2_title">Community Engagement</h4>
+                                    <p data-i18n="slide3_feat2_desc">Building awareness, participation, and support .</p>
                                 </div>
                             </div>
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_communities_title">Stronger Communities</h4>
-                                    <p data-i18n="card_communities_desc">Creating inclusive and supportive communities.
-                                    </p>
+                                    <h4 data-i18n="slide3_feat3_title">Lasting Impact</h4>
+                                    <p data-i18n="slide3_feat3_desc">Strengthening communities through education and empowerment.</p>
                                 </div>
+                            
+
                             </div>
                         </div>
                         <div class="slide-cta">
-                            <a href="About.html" class="hero-btn btn-solid">
-                                <span data-i18n="read_more">Read More</span> <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            <button type="button" class="hero-btn btn-outline watch-full-video-trigger"
+                                id="slide3WatchVideoBtn">
+                                <i class="fa-solid fa-circle-play"></i> <span data-i18n="slide3_btn">Watch More</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -284,40 +309,44 @@
 
             <!-- SLIDE 4 -->
             <div class="hero-slide">
+                <div class="slide-bg slide1-bg">
+                    <div class="slide-overlay"></div>
+                </div>
                 <div class="container hero-container">
                     <div class="slide-content">
                         <h1 class="slide-title" data-i18n="slide4_title">Be Part of the Change</h1>
                         <p class="slide-description" data-i18n="slide4_desc">
-                            Every contribution makes a difference. Whether you choose to mentor, volunteer, or partner
-                            with us, your support helps create opportunities for children and strengthens communities.
+                            Together, we can create opportunities that transform lives. Whether as a mentor, volunteer, donor, or partner, your support helps empower underprivileged youth through education, future-ready skills, and career pathways, creating lasting impact for individuals, families, and communnities.
                         </p>
-                        <div class="slide-features">
+                        <div class="slide-features slide1-features">
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-book-open"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_mentor_title">Mentor</h4>
-                                    <p data-i18n="card_mentor_desc">Guide students to achieve their dreams.</p>
+                                    <h4 data-i18n="slide4_feat1_title">Mentor</h4>
+                                    <p data-i18n="slide4_feat1_desc">Guide and inspire future leaders.</p>
                                 </div>
                             </div>
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-hands-holding"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_volunteer_title">Volunteer</h4>
-                                    <p data-i18n="card_volunteer_desc">Give your time, create impact.</p>
+                                    <h4 data-i18n="slide4_feat2_title">volunteer</h4>
+                                    <p data-i18n="slide4_feat2_desc">Contribute your time, skills and expertise.</p>
                                 </div>
                             </div>
                             <div class="feature-item">
-                                <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+                                <div class="feature-icon"><i class="fa-solid fa-star"></i></div>
                                 <div class="feature-text">
-                                    <h4 data-i18n="card_partner_title">Partner</h4>
-                                    <p data-i18n="card_partner_desc">Together we can build a better tomorrow.</p>
+                                    <h4 data-i18n="slide4_feat3_title">Partner</h4>
+                                    <p data-i18n="slide4_feat3_desc">Collaborate to create lasting social impact.</p>
                                 </div>
                             </div>
+                            
                         </div>
                         <div class="slide-cta">
-                            <a href="getinvolved.html" class="hero-btn btn-solid">
-                                <span data-i18n="read_more">Read More</span> <i class="fa-solid fa-arrow-right"></i>
-                            </a>
+                            <button type="button" class="hero-btn btn-outline watch-full-video-trigger"
+                                id="slide4WatchVideoBtn">
+                                <i class="fa-solid fa-circle-play"></i> <span data-i18n="slide4_btn">Watch More</span>
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -326,42 +355,34 @@
         </div>
 
         <!-- Slider Arrows -->
-        <button class="slider-arrow prev-arrow" id="prevSlide" aria-label="Previous Slide">
+        <button type="button" class="slider-arrow prev-arrow" id="prevSlide" aria-label="Previous Slide">
             <i class="fa-solid fa-chevron-left"></i>
         </button>
-        <button class="slider-arrow next-arrow" id="nextSlide" aria-label="Next Slide">
+        <button type="button" class="slider-arrow next-arrow" id="nextSlide" aria-label="Next Slide">
             <i class="fa-solid fa-chevron-right"></i>
         </button>
 
         <!-- Pagination Dots -->
-        <div class="slider-dots-container" id="sliderDots">
-            <span class="dot active" data-index="0"></span>
-            <span class="dot" data-index="1"></span>
-            <span class="dot" data-index="2"></span>
-            <span class="dot" data-index="3"></span>
+        <div class="slider-dots-container" id="sliderDots" role="group" aria-label="Slide Navigation">
+            <button type="button" class="dot active" data-index="0" aria-label="Go to slide 1" style="padding: 0;"></button>
+            <button type="button" class="dot" data-index="1" aria-label="Go to slide 2" style="padding: 0;"></button>
+            <button type="button" class="dot" data-index="2" aria-label="Go to slide 3" style="padding: 0;"></button>
+            <button type="button" class="dot" data-index="3" aria-label="Go to slide 4" style="padding: 0;"></button>
         </div>
 
-        <!-- Hero Sound Toggle Button -->
-        <button type="button" class="hero-sound-btn is-muted" id="heroSoundToggleBtn" aria-label="Toggle Background Video Sound" title="Click to Unmute">
-            <i class="fa-solid fa-volume-xmark" id="heroSoundIcon"></i>
-            <span class="sound-text" id="heroSoundText">Sound Off</span>
-        </button>
     </section>
 
     <!-- FULL YOUTUBE VIDEO MODAL -->
-    <div id="heroFullVideoModal" class="video-modal" aria-hidden="true" role="dialog" aria-label="Hero Video Player">
-        <div class="video-modal-backdrop" id="heroFullVideoModalBackdrop"></div>
+    <div id="heroVideoModal" class="video-modal" aria-hidden="true" role="dialog"
+        aria-label="Hero YouTube Video Player">
+        <div class="video-modal-backdrop" id="closeHeroVideoModalBackdrop"></div>
         <div class="video-modal-container">
-            <button type="button" class="video-modal-close" id="closeHeroFullVideoModalBtn"
+            <button type="button" class="video-modal-close" id="closeHeroVideoModalBtn"
                 aria-label="Close video player">&times;</button>
             <div class="video-player-wrapper">
-                <iframe id="heroFullVideoIframe"
-                    src=""
-                    title="Anish Jadhav Memorial Foundation Video"
-                    frameborder="0"
+                <iframe id="modalYoutubeIframe" src="" title="AJMF Full Video Player" frameborder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen>
-                </iframe>
+                    allowfullscreen></iframe>
             </div>
         </div>
     </div>
@@ -379,8 +400,8 @@
                     <div class="stat-icon-circle">
                         <i class="fas fa-graduation-cap"></i>
                     </div>
-                    <div class="home-stat-number">800+</div>
-                    <div class="home-stat-label" data-i18n="stat_students">Students Supported</div>
+                    <div class="home-stat-number">500+</div>
+                    <div class="home-stat-label" data-i18n="home_stat_students">Youth empowered</div>
                 </div>
 
                 <!-- CARD 2 -->
@@ -388,8 +409,8 @@
                     <div class="stat-icon-circle">
                         <i class="fas fa-user-friends"></i>
                     </div>
-                    <div class="home-stat-number">7+</div>
-                    <div class="home-stat-label" data-i18n="stat_programs">Programs Conducted</div>
+                    <div class="home-stat-number">5+</div>
+                    <div class="home-stat-label" data-i18n="home_stat_programs">Transformative</div>
                 </div>
 
                 <!-- CARD 3 -->
@@ -398,7 +419,7 @@
                         <i class="fas fa-handshake"></i>
                     </div>
                     <div class="home-stat-number">10+</div>
-                    <div class="home-stat-label" data-i18n="stat_partners">Partner Organizations</div>
+                    <div class="home-stat-label" data-i18n="home_stat_partners">Strategic partnership</div>
                 </div>
 
                 <!-- CARD 4 -->
@@ -407,7 +428,7 @@
                         <i class="fas fa-trophy"></i>
                     </div>
                     <div class="home-stat-number">25+</div>
-                    <div class="home-stat-label" data-i18n="stat_events">Events Conducted</div>
+                    <div class="home-stat-label" data-i18n="home_stat_events">Learning and Community Initiatives.</div>
                 </div>
 
             </div>
@@ -415,87 +436,7 @@
     </section>
 
     <!-- ================= PARTNERSHIP SECTION (MATCHING REFERENCE ASSETS & LAYOUT) ================= -->
-    <section class="ajmf-values-outer-wrapper"
-        style="background: #fff7ee; padding: 30px 0 50px 0; position: relative; overflow: hidden;" id="partner">
-        <!-- BOTANICAL CUTOUT BACKGROUND DECORATION LAYER -->
-        <div style="position: absolute; inset: 0; background-image: url('images-photo/watercolor_frame_bg.png'); background-size: cover; background-position: center; opacity: 0.22; pointer-events: none; z-index: 0;"></div>
-        <div class="our-partner-wrapper" style="position: relative; z-index: 1;">
-            <!-- LEFT BOTANICAL BACKGROUND ACCENT -->
-
-
-            <!-- RIGHT BOTANICAL & HANDWRITTEN ACCENTS -->
-
-            <div class="values-script-right" style="top: 40px; right: 10px; z-index: 2;">
-                <span>Better<br>Futures<br>Together</span>
-                <span class="accent-stroke"></span>
-            </div>
-
-            <div class="partner-row-container">
-                <!-- LEFT DARK NAVY PANEL (WITH BLENDED HANDS PHOTO & SCRIPT) -->
-                <div class="partner-left-panel">
-                    <span class="partner-tag" data-i18n="partner_label">OUR PARTNER</span>
-                    <h2 class="partner-title" data-i18n="partner_title_stronger">Stronger Together.<br>Greater <span
-                            class="highlight-orange">Impact.</span></h2>
-                    <p class="partner-desc" data-i18n="partner_banner_desc">
-                        Working together with <span class="navgurukul-name"><span class="nav-text">Nav</span><span class="gurukul-text">Gurukul</span></span> to empower youth through industry-relevant
-                        education, technology and career-focused learning.
-                    </p>
-                    <a href="partnership.html" class="btn-partner-learn">
-                        <span data-i18n="explore_partnership">Explore Our Partnership</span> <i
-                            class="fa-solid fa-arrow-right"></i>
-                    </a>
-
-                    <div class="partner-script-accent">
-                        <span>Empower<br>Educate<br>Elevate</span>
-                        <span class="accent-stroke"></span>
-                    </div>
-                </div>
-
-                <!-- RIGHT WHITE INFORMATION PANEL -->
-                <div class="partner-right-panel">
-                    <!-- OUR PARTNER LOGOS BLOCK -->
-                    <div class="partner-block partner-logos-block">
-                        <div class="partner-logos-pair">
-                            <img src="logo.jpeg" alt="AJMF Logo" class="partner-logo-img" />
-                            <span class="partner-times">×</span>
-                            <img src="navgurukul.logo.jpg" alt="NavGurukul Logo"
-                                class="partner-logo-img navgurukul-img" />
-                        </div>
-                        <h4 class="partner-block-title" data-i18n="our_partner_title">Our Partner</h4>
-                        <p class="partner-block-desc" data-i18n="our_partner_desc">Working together for a brighter
-                            tomorrow.</p>
-                    </div>
-
-                    <div class="partner-divider"></div>
-
-                    <!-- BENEFIT 1: QUALITY EDUCATION -->
-                    <div class="partner-block">
-                        <div class="partner-icon-circle"><i class="fa-solid fa-graduation-cap"></i></div>
-                        <h4 class="partner-block-title" data-i18n="partner_benefit_1">Quality Education</h4>
-                        <p class="partner-block-desc">Building practical skills for real opportunities.</p>
-                    </div>
-
-                    <div class="partner-divider"></div>
-
-                    <!-- BENEFIT 2: SKILL DEVELOPMENT -->
-                    <div class="partner-block">
-                        <div class="partner-icon-circle"><i class="fa-solid fa-code"></i></div>
-                        <h4 class="partner-block-title" data-i18n="partner_benefit_2">Skill Development</h4>
-                        <p class="partner-block-desc">Hands-on learning for future careers.</p>
-                    </div>
-
-                    <div class="partner-divider"></div>
-
-                    <!-- BENEFIT 3: CAREER OPPORTUNITIES -->
-                    <div class="partner-block">
-                        <div class="partner-icon-circle"><i class="fa-solid fa-briefcase"></i></div>
-                        <h4 class="partner-block-title" data-i18n="partner_benefit_3">Career Opportunities</h4>
-                        <p class="partner-block-desc">Creating pathways to meaningful growth.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div data-shared-partnership></div>
 
     <!-- ================= ABOUT US / STORY SECTION (MATCHING REFERENCE DESIGN) ================= -->
     <section class="about-section"
@@ -522,7 +463,7 @@
                         <!-- HANDWRITTEN TAPE NOTE ACCENT -->
                         <div class="building-tape-note"
                             style="position: absolute; bottom: 18px; left: -15px; background: #fffdf5; border: 1px solid #f2e7d7; padding: 10px 18px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); transform: rotate(-2.5deg); z-index: 3;">
-                            <span
+                            <span data-i18n="ribbon_place_pair"
                                 style="font-family: 'Caveat', 'Playfair Display', cursive, serif; font-size: 22px; font-style: italic; color: #0b2d5c; font-weight: 600; line-height: 1.2; display: block;">A
                                 place to learn<br>A place to grow</span>
                         </div>
@@ -537,30 +478,19 @@
                     <h2 class="ajmf-section-title"
                         style="font-family: 'Playfair Display', Georgia, serif; font-size: 38px; font-weight: 700; color: #0b2d5c !important; line-height: 1.25; margin: 0 0 16px 0;"
                         data-i18n="about_story_title">
-                        The Story Behind<br>Anish Jadhav Memorial <span
+                        The Story Behind Anish Jadhav Memorial <span
                             style="color: #ea580c !important;">Foundation</span>
                     </h2>
 
-                    <p style="font-family: 'Poppins', sans-serif; font-size: 14px; line-height: 1.7; color: #64748b !important; margin-bottom: 16px;"
-                        data-i18n="about_p1">
-                         Anish Jadhav Memorial Foundation is a non-profit organization working to provide quality education, skills and opportunities to children from
-                            underserved communities.
+                    <p style="font-family: 'Poppins', sans-serif; font-size: 14px; line-height: 1.7; color: #64748b !important; margin-bottom: 0;"
+                        data-i18n="home_about_p1">
+                      <b>Anish Jadhav Memorial Foundation</b> is proud to partner with <b>NavGurukul</b>, an innovative non-profit organization dedicated to empowering young people from underprivileged backgrounds. Through comprehensive technical and soft-skills training, the programme prepares students to pursue higher education and build rewarding careers in technology. Upon successful completion, students receive placement support to secure opportunities aligned with their aspirations.  
                     </p>
-
-                    <div style="margin-top: 24px;">
-                        <a href="About.html" class="about-read-btn"
-                            style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 28px; border: 1.5px solid #ea580c; color: #ea580c; border-radius: 50px; text-decoration: none; font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 600; transition: all 0.3s ease;">
-                            <span data-i18n="read_more_about">Read More About Us</span> <i
-                                class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
                 </div>
 
             </div>
         </div>
     </section>
-
-
 
     <!-- WHAT WE DO SECTION (7 LEARNING APPROACHES SLIDER) -->
     <section class="focus-area-section" id="what-we-do"
@@ -791,8 +721,8 @@
     <section class="testimonial-section video-carousel-section">
 
         <div class="section-heading">
-            <span class="sub-title" data-i18n="testimonial_tag">WHAT PEOPLE SAY</span>
-            <h2 data-i18n="testimonial_title">Voices That Inspire Us</h2>
+            <span class="sub-title" data-i18n="testimonial_tag">Life at AJMF</span>
+            <h2 data-i18n="testimonial_title">Learning. Growing. Transforming</h2>
             <div class="heading-line"></div>
         </div>
 
@@ -800,6 +730,8 @@
             <!-- Carousel Viewport -->
             <div class="video-carousel-viewport">
                 <div id="voicesCarouselTrack" class="video-carousel-track">
+
+
 
                     <!-- Reel Card 2 -->
                     <div class="reel-card">
@@ -842,6 +774,8 @@
                                     class="fa-solid fa-volume-xmark"></i></button>
                         </div>
                     </div>
+
+
                 </div>
             </div>
         </div>
@@ -854,18 +788,42 @@
             const track = document.getElementById('voicesCarouselTrack');
             if (!track) return;
 
-            // Clone cards once for continuous infinite seamless scrolling
+            // Build two identical halves where each half exceeds the viewport width
+            // so translateX(-50%) loops seamlessly with zero blank space on any screen size.
             const originalCards = Array.from(track.children);
-            originalCards.forEach(card => {
-                const clone = card.cloneNode(true);
-                track.appendChild(clone);
-            });
+            const carouselViewport = track.closest('.video-carousel-viewport');
+            const viewportWidth = carouselViewport ? carouselViewport.clientWidth : window.innerWidth;
+            const singleSetWidth = track.scrollWidth || (originalCards.length * 333);
+            const repeatsPerHalf = Math.max(2, Math.ceil((viewportWidth + 320) / Math.max(singleSetWidth, 1)));
+            const totalClonedSets = (repeatsPerHalf * 2) - 1;
+
+            for (let i = 0; i < totalClonedSets; i++) {
+                originalCards.forEach(card => {
+                    const clone = card.cloneNode(true);
+                    track.appendChild(clone);
+                });
+            }
+
+            // Preserve existing scrolling speed proportionally across the extended track
+            track.style.animationDuration = (35 * repeatsPerHalf) + 's';
 
             // Attach play/pause handlers to all video cards
             const allCards = track.querySelectorAll('.reel-card');
             allCards.forEach(card => {
                 const video = card.querySelector('video');
                 const playBtn = card.querySelector('.reel-center-play');
+                if (video) {
+                    video.muted = true;
+                    video.loop = true;
+                    video.playsInline = true;
+                    video.addEventListener('ended', function () {
+                        video.currentTime = 0;
+                        video.play().catch(function () {});
+                    });
+                    if (video.paused) {
+                        video.play().catch(function () {});
+                    }
+                }
                 if (video && playBtn) {
                     card.addEventListener('click', function (e) {
                         if (e.target.closest('.reel-sound-toggle')) return;
@@ -897,106 +855,9 @@
 </main>
 
 <!-- ================= FOOTER ================= -->
-<footer class="footer">
-    <div class="footer-container">
-
-        <!-- Column 1 -->
-        <div class="footer-col foundation">
-            <div class="logo-box">
-                <img src="logo.jpeg" alt="AJMF Logo">
-                <div class="footer-logo-content">
-                    <h2>Anish Jadhav <br> Memorial Foundation</h2>
-                    <p>EDUCATE • EMPOWER • ELEVATE</p>
-                </div>
-            </div>
-
-            <p class="foundation-text" data-i18n="footer_foundation_text">
-                Empowering young minds through education,
-                research and community support.
-            </p>
-
-            <div class="social-icons">
-                <a href="https://www.facebook.com/anishjmf" target="_blank" rel="noopener noreferrer"
-                    aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/explore/locations/112795623857018/anish-jadhav-memorial-foundation/"
-                    target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i
-                        class="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/posts/brigadier-dr-kishor-jadhav-ph-d-97a3934b_anish-jadhav-memorial-foundation-skilling-activity-7180232279640719360-Uw2g/"
-                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
-                        class="fab fa-linkedin-in"></i></a>
-                <a href="https://www.youtube.com/@AnishJadhavMemorialFoundation" target="_blank"
-                    rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
-
-        <!-- Column 2 -->
-        <div class="footer-col">
-            <h3 data-i18n="footer_quick_links">Quick Links</h3>
-            <ul>
-                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
-                <li><a href="About.html" data-i18n="nav_about">About Anish</a></li>
-                <li><a href="programs.html" data-i18n="nav_academics">Academics</a></li>
-                <li><a href="gallery.html" data-i18n="nav_studentlife">Student Life</a></li>
-                <li><a href="contact.html" data-i18n="nav_contact">Contact Us</a></li>
-            </ul>
-        </div>
-
-        <!-- Column 3 -->
-        <div class="footer-col">
-            <h3 data-i18n="nav_programs">Our Programs</h3>
-            <ul>
-                <li><a href="programs.html#school-of-programming" data-i18n="prog_sop">School of Programming</a></li>
-                <li><a href="programs.html#school-of-business" data-i18n="prog_sob">School of Business</a></li>
-                <li><a href="programs.html#school-of-finance" data-i18n="prog_sof">School of Finance</a></li>
-                <li><a href="programs.html#school-of-education" data-i18n="prog_soe">School of Education</a></li>
-                <li><a href="programs.html#school-of-second-chance" data-i18n="prog_sosc">School of Second Chance</a>
-                </li>
-            </ul>
-        </div>
-
-        <!-- Column 4 -->
-        <div class="footer-col contact">
-            <h3 data-i18n="nav_contact">Contact Us</h3>
-            <p>
-                <i class="fas fa-map-marker-alt"></i>
-                <a href="https://www.google.com/maps/search/?api=1&query=Anish+Jadhav+Memorial+Foundation+JW3M%2BC7+Gharukul+Properties+Survey+No.+60%2F1+Pathare+Wasti+Lohegaon+Pune+Maharashtra+411047+India"
-                    target="_blank" rel="noopener noreferrer">
-                    Anish Jadhav Memorial Foundation<br>
-                    JW3M+C7, Gharukul Properties,<br>
-                    Survey No. 60/1, Pathare Wasti,<br>
-                    Lohegaon, Pune,<br>
-                    Maharashtra 411047, India
-                </a>
-            </p>
-            <p>
-                <i class="fas fa-phone-alt"></i>
-                <a href="tel:+919876543210">+91 98765 43210</a>
-            </p>
-            <p>
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:info@anishjadhavmemorialfoundation.org">info@anishjadhavmemorialfoundation.org</a>
-            </p>
-            <p>
-                <i class="fas fa-globe"></i>
-                <a href="http://anishjadhavmemorialfoundation.org/" target="_blank" rel="noopener noreferrer">
-                    anishjadhavmemorialfoundation.org
-                </a>
-            </p>
-        </div>
-
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>
-            © 2026 Anish Jadhav Memorial Foundation.
-            <span data-i18n="footer_rights">All Rights Reserved.</span>
-        </p>
-        <p data-i18n="footer_tagline">
-            Designed with ❤️ for a better tomorrow
-        </p>
-    </div>
-</footer>
+<div data-shared-footer></div>
+<script src="js/partnership-component.js"></script>
+<script src="js/footer-component.js"></script>
 
 
 
@@ -1011,197 +872,341 @@
         const readBtnText = document.getElementById('readBtnText');
         const readBtnIcon = document.getElementById('readBtnIcon');
 
+        function syncReadBtnText() {
+            if (!readBtnText || !moreContent) return;
+            const isHi = (localStorage.getItem('language') === 'hi');
+            if (moreContent.classList.contains('show')) {
+                readBtnText.textContent = isHi ? 'कम पढ़ें' : 'Read Less';
+                if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-up';
+            } else {
+                readBtnText.textContent = isHi ? 'हमारे बारे में और पढ़ें' : 'Read More About Us';
+                if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-down';
+            }
+        }
+
         if (readBtn && moreContent) {
             readBtn.addEventListener('click', function (e) {
                 e.preventDefault();
                 moreContent.classList.toggle('show');
-                if (moreContent.classList.contains('show')) {
-                    if (readBtnText) readBtnText.textContent = 'Read Less';
-                    if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-up';
+                syncReadBtnText();
+            });
+            window.addEventListener('ajmfLanguageChange', syncReadBtnText);
+        }
+
+        // Hero 3-Slide Carousel Initialization (preserves continuous background video)
+        const heroSlides = document.querySelectorAll('.hero-slide');
+        const heroDots = document.querySelectorAll('#sliderDots .dot');
+        const heroPrevBtn = document.getElementById('prevSlide');
+        const heroNextBtn = document.getElementById('nextSlide');
+        const heroSectionEl = document.querySelector('.hero-slider-section');
+        let currentHeroSlide = 0;
+        let heroAutoSlideTimer = null;
+
+        function goToHeroSlide(index) {
+            if (heroSlides.length === 0) return;
+            if (index < 0) {
+                index = heroSlides.length - 1;
+            } else if (index >= heroSlides.length) {
+                index = 0;
+            }
+
+            heroSlides.forEach(function (slide, i) {
+                if (i === index) {
+                    slide.classList.add('active');
                 } else {
-                    if (readBtnText) readBtnText.textContent = 'Read More About Us';
-                    if (readBtnIcon) readBtnIcon.className = 'fa-solid fa-arrow-down';
+                    slide.classList.remove('active');
+                }
+            });
+
+            heroDots.forEach(function (dot, i) {
+                const isActive = (i === index);
+                dot.classList.toggle('active', isActive);
+                dot.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            });
+
+            currentHeroSlide = index;
+        }
+
+        function nextHeroSlide() {
+            goToHeroSlide(currentHeroSlide + 1);
+        }
+
+        function prevHeroSlide() {
+            goToHeroSlide(currentHeroSlide - 1);
+        }
+
+        function startHeroAutoSlide() {
+            stopHeroAutoSlide();
+            if (heroSlides.length > 1) {
+                heroAutoSlideTimer = setInterval(nextHeroSlide, 5000);
+            }
+        }
+
+        function stopHeroAutoSlide() {
+            if (heroAutoSlideTimer) {
+                clearInterval(heroAutoSlideTimer);
+                heroAutoSlideTimer = null;
+            }
+        }
+
+        if (heroSlides.length > 0) {
+            goToHeroSlide(0);
+            startHeroAutoSlide();
+        }
+
+        if (heroNextBtn) {
+            heroNextBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                nextHeroSlide();
+                startHeroAutoSlide();
+            });
+        }
+
+        if (heroPrevBtn) {
+            heroPrevBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                prevHeroSlide();
+                startHeroAutoSlide();
+            });
+        }
+
+        heroDots.forEach(function (dot) {
+            dot.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                const idx = parseInt(dot.getAttribute('data-index'), 10);
+                if (!isNaN(idx)) {
+                    goToHeroSlide(idx);
+                    startHeroAutoSlide();
+                }
+            });
+        });
+
+        if (heroSectionEl) {
+            heroSectionEl.addEventListener('mouseenter', stopHeroAutoSlide);
+            heroSectionEl.addEventListener('mouseleave', startHeroAutoSlide);
+
+            let heroTouchStartX = 0;
+            heroSectionEl.addEventListener('touchstart', function (e) {
+                heroTouchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+            heroSectionEl.addEventListener('touchend', function (e) {
+                const heroTouchEndX = e.changedTouches[0].screenX;
+                if (heroTouchStartX - heroTouchEndX > 40) {
+                    nextHeroSlide();
+                    startHeroAutoSlide();
+                } else if (heroTouchEndX - heroTouchStartX > 40) {
+                    prevHeroSlide();
+                    startHeroAutoSlide();
+                }
+            }, { passive: true });
+        }
+
+        // Hero Sound ON/OFF Toggle Button Handler for Existing Hero Video
+        const heroSoundBtn = document.getElementById('heroSoundBtn');
+        const heroSoundIcon = document.getElementById('heroSoundIcon');
+        let isHeroMuted = true;
+
+        function unmuteHeroVideo() {
+            const heroIframe = document.getElementById('heroYoutubeBg');
+            if (heroIframe && heroIframe.contentWindow) {
+                try {
+                    heroIframe.contentWindow.postMessage('{"event":"command","func":"unMute","args":""}', '*');
+                    heroIframe.contentWindow.postMessage('{"event":"command","func":"setVolume","args":[100]}', '*');
+                } catch (e) {}
+            }
+            if (window.heroYoutubePlayer && typeof window.heroYoutubePlayer.unMute === 'function') {
+                try {
+                    window.heroYoutubePlayer.unMute();
+                    if (typeof window.heroYoutubePlayer.setVolume === 'function') {
+                        window.heroYoutubePlayer.setVolume(100);
+                    }
+                } catch (e) {}
+            }
+            if (heroSoundIcon) {
+                heroSoundIcon.className = 'fa-solid fa-volume-high';
+            }
+            if (heroSoundBtn) {
+                heroSoundBtn.setAttribute('aria-label', 'Mute Sound');
+            }
+            isHeroMuted = false;
+        }
+
+        function muteHeroVideo() {
+            const heroIframe = document.getElementById('heroYoutubeBg');
+            if (heroIframe && heroIframe.contentWindow) {
+                try {
+                    heroIframe.contentWindow.postMessage('{"event":"command","func":"mute","args":""}', '*');
+                } catch (e) {}
+            }
+            if (window.heroYoutubePlayer && typeof window.heroYoutubePlayer.mute === 'function') {
+                try {
+                    window.heroYoutubePlayer.mute();
+                } catch (e) {}
+            }
+            if (heroSoundIcon) {
+                heroSoundIcon.className = 'fa-solid fa-volume-xmark';
+            }
+            if (heroSoundBtn) {
+                heroSoundBtn.setAttribute('aria-label', 'Unmute Sound');
+            }
+            isHeroMuted = true;
+        }
+
+        if (heroSoundBtn) {
+            heroSoundBtn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                if (isHeroMuted) {
+                    unmuteHeroVideo();
+                } else {
+                    muteHeroVideo();
                 }
             });
         }
 
-        // Hero Background Video 16:9 Aspect Ratio Resize Function
-        function resizeHeroVideo() {
-            const container = document.getElementById('heroVideoBgContainer');
-            const wrapper = document.querySelector('.hero-video-wrapper');
-            if (!container || !wrapper) return;
-            const w = container.offsetWidth || window.innerWidth;
-            const h = container.offsetHeight || 640;
-            const aspect = 16 / 9;
+        // Hero YouTube Background IFrame API Loop & Player Setup
+        (function initHeroYoutubeLoop() {
+            const heroIframe = document.getElementById('heroYoutubeBg');
+            if (!heroIframe) return;
 
-            let videoW, videoH;
-            if (w / h > aspect) {
-                videoW = w;
-                videoH = w / aspect;
-            } else {
-                videoH = h;
-                videoW = h * aspect;
-            }
-
-            wrapper.style.width = Math.ceil(videoW) + 'px';
-            wrapper.style.height = Math.ceil(videoH) + 'px';
-        }
-
-        window.addEventListener('resize', resizeHeroVideo);
-        resizeHeroVideo();
-
-        // Hero Slider Functionality
-        const slides = document.querySelectorAll('.hero-slide');
-        const dots = document.querySelectorAll('#sliderDots .dot');
-        const prevBtn = document.getElementById('prevSlide');
-        const nextBtn = document.getElementById('nextSlide');
-        const sliderContainer = document.querySelector('.hero-slider-section');
-
-        if (slides.length > 0) {
-            let currentSlide = 0;
-            let slideInterval = null;
-            const autoSlideDuration = 6000;
-
-            function showSlide(index) {
-                if (index < 0) {
-                    currentSlide = slides.length - 1;
-                } else if (index >= slides.length) {
-                    currentSlide = 0;
-                } else {
-                    currentSlide = index;
-                }
-
-                slides.forEach((slide, i) => {
-                    if (i === currentSlide) {
-                        slide.classList.add('active');
-                    } else {
-                        slide.classList.remove('active');
-                    }
-                });
-
-                dots.forEach((dot, i) => {
-                    if (i === currentSlide) {
-                        dot.classList.add('active');
-                    } else {
-                        dot.classList.remove('active');
-                    }
-                });
-            }
-
-            function startAutoSlide() {
-                stopAutoSlide();
-                slideInterval = setInterval(() => {
-                    showSlide(currentSlide + 1);
-                }, autoSlideDuration);
-            }
-
-            function stopAutoSlide() {
-                if (slideInterval) {
-                    clearInterval(slideInterval);
-                    slideInterval = null;
-                }
-            }
-
-            // Hero Full YouTube Video Modal Handlers
-            const heroVideoModal = document.getElementById('heroFullVideoModal');
-            const heroVideoModalBackdrop = document.getElementById('heroFullVideoModalBackdrop');
-            const closeHeroVideoModalBtn = document.getElementById('closeHeroFullVideoModalBtn');
-            const heroVideoIframe = document.getElementById('heroFullVideoIframe');
-            const openVideoButtons = document.querySelectorAll('.js-open-hero-video');
-
-            function openHeroFullVideoModal() {
-                if (!heroVideoModal || !heroVideoIframe) return;
-                stopAutoSlide();
-                heroVideoIframe.src = "https://www.youtube.com/embed/MuvRV_MyX5I?autoplay=1&rel=0&enablejsapi=1&vq=hd1080&hd=1";
-                heroVideoModal.classList.add('is-active');
-                heroVideoModal.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-            }
-
-            function closeHeroFullVideoModal() {
-                if (!heroVideoModal || !heroVideoIframe) return;
-                heroVideoModal.classList.remove('is-active');
-                heroVideoModal.setAttribute('aria-hidden', 'true');
-                heroVideoIframe.src = ""; // Clears iframe to stop playback instantly
-                document.body.style.overflow = '';
-                startAutoSlide();
-            }
-
-            openVideoButtons.forEach(btn => {
-                btn.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    openHeroFullVideoModal();
-                });
-            });
-
-            if (closeHeroVideoModalBtn) {
-                closeHeroVideoModalBtn.addEventListener('click', closeHeroFullVideoModal);
-            }
-
-            if (heroVideoModalBackdrop) {
-                heroVideoModalBackdrop.addEventListener('click', closeHeroFullVideoModal);
-            }
-
-            document.addEventListener('keydown', function (e) {
-                if (e.key === 'Escape' && heroVideoModal && heroVideoModal.classList.contains('is-active')) {
-                    closeHeroFullVideoModal();
-                }
-            });
-
-            if (prevBtn) {
-                prevBtn.addEventListener('click', () => {
-                    showSlide(currentSlide - 1);
-                    startAutoSlide();
-                });
-            }
-
-            if (nextBtn) {
-                nextBtn.addEventListener('click', () => {
-                    showSlide(currentSlide + 1);
-                    startAutoSlide();
-                });
-            }
-
-            dots.forEach((dot, index) => {
-                dot.addEventListener('click', () => {
-                    showSlide(index);
-                    startAutoSlide();
-                });
-            });
-
-            if (sliderContainer) {
-                sliderContainer.addEventListener('mouseenter', stopAutoSlide);
-                sliderContainer.addEventListener('mouseleave', startAutoSlide);
-
-                // Mobile Touch Swipe Support
-                let touchStartX = 0;
-                let touchEndX = 0;
-
-                sliderContainer.addEventListener('touchstart', function (e) {
-                    if (e.touches && e.touches.length > 0) {
-                        touchStartX = e.touches[0].clientX;
-                    }
-                    stopAutoSlide();
-                }, { passive: true });
-
-                sliderContainer.addEventListener('touchend', function (e) {
-                    if (e.changedTouches && e.changedTouches.length > 0) {
-                        touchEndX = e.changedTouches[0].clientX;
-                        const diffX = touchStartX - touchEndX;
-                        if (Math.abs(diffX) > 40) {
-                            if (diffX > 0) {
-                                showSlide(currentSlide + 1); // Swipe left
-                            } else {
-                                showSlide(currentSlide - 1); // Swipe right
+            function createHeroPlayer() {
+                if (window.heroYoutubePlayer || !window.YT || !window.YT.Player) return;
+                window.heroYoutubePlayer = new YT.Player('heroYoutubeBg', {
+                    events: {
+                        'onReady': function (event) {
+                            try {
+                                if (isHeroMuted && typeof event.target.mute === 'function') {
+                                    event.target.mute();
+                                }
+                                if (typeof event.target.setLoop === 'function') {
+                                    event.target.setLoop(true);
+                                }
+                                if (typeof event.target.playVideo === 'function') {
+                                    event.target.playVideo();
+                                }
+                            } catch (e) {}
+                        },
+                        'onStateChange': function (event) {
+                            if (window.YT && window.YT.PlayerState && event.data === window.YT.PlayerState.ENDED) {
+                                try {
+                                    event.target.seekTo(0, true);
+                                    event.target.playVideo();
+                                } catch (e) {}
                             }
                         }
                     }
-                    startAutoSlide();
-                }, { passive: true });
+                });
             }
 
-            startAutoSlide();
+            if (window.YT && window.YT.Player) {
+                createHeroPlayer();
+            } else {
+                const prevYtReady = window.onYouTubeIframeAPIReady;
+                window.onYouTubeIframeAPIReady = function () {
+                    if (typeof prevYtReady === 'function') prevYtReady();
+                    createHeroPlayer();
+                };
+                if (!document.querySelector('script[src*="youtube.com/iframe_api"]')) {
+                    const ytTag = document.createElement('script');
+                    ytTag.src = 'https://www.youtube.com/iframe_api';
+                    document.head.appendChild(ytTag);
+                }
+            }
+        })();
+
+        // Slide 1 YouTube Video Modal Handlers
+        const watchSlide1Btn = document.getElementById('slide1WatchVideoBtn');
+        const heroVideoModal = document.getElementById('heroVideoModal');
+        const closeHeroVideoModalBackdrop = document.getElementById('closeHeroVideoModalBackdrop');
+        const closeHeroVideoModalBtn = document.getElementById('closeHeroVideoModalBtn');
+        const modalYoutubeIframe = document.getElementById('modalYoutubeIframe');
+        const slide1YoutubeEmbedUrl = "https://www.youtube.com/embed/MuvRV_MyX5I?enablejsapi=1&autoplay=1&mute=0&controls=1&loop=1&playlist=MuvRV_MyX5I&rel=0";
+
+        function pauseHeroBackgroundVideo() {
+            const heroIframe = document.getElementById('heroYoutubeBg');
+            if (heroIframe && heroIframe.contentWindow) {
+                try {
+                    heroIframe.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+                    heroIframe.contentWindow.postMessage('{"event":"command","func":"mute","args":""}', '*');
+                } catch (e) {}
+            }
+            if (window.heroYoutubePlayer && typeof window.heroYoutubePlayer.pauseVideo === 'function') {
+                try {
+                    window.heroYoutubePlayer.pauseVideo();
+                    window.heroYoutubePlayer.mute();
+                } catch (e) {}
+            }
         }
+
+        function resumeHeroBackgroundVideo() {
+            const heroIframe = document.getElementById('heroYoutubeBg');
+            if (heroIframe && heroIframe.contentWindow) {
+                try {
+                    heroIframe.contentWindow.postMessage('{"event":"command","func":"playVideo","args":""}', '*');
+                    if (!isHeroMuted) {
+                        heroIframe.contentWindow.postMessage('{"event":"command","func":"unMute","args":""}', '*');
+                    } else {
+                        heroIframe.contentWindow.postMessage('{"event":"command","func":"mute","args":""}', '*');
+                    }
+                } catch (e) {}
+            }
+            if (window.heroYoutubePlayer && typeof window.heroYoutubePlayer.playVideo === 'function') {
+                try {
+                    window.heroYoutubePlayer.playVideo();
+                    if (!isHeroMuted && typeof window.heroYoutubePlayer.unMute === 'function') {
+                        window.heroYoutubePlayer.unMute();
+                    } else if (isHeroMuted && typeof window.heroYoutubePlayer.mute === 'function') {
+                        window.heroYoutubePlayer.mute();
+                    }
+                } catch (e) {}
+            }
+        }
+
+        function openHeroVideoModal() {
+            if (!heroVideoModal || !modalYoutubeIframe) return;
+            stopHeroAutoSlide();
+            pauseHeroBackgroundVideo();
+            modalYoutubeIframe.src = slide1YoutubeEmbedUrl;
+            heroVideoModal.classList.add('is-active');
+            heroVideoModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeHeroVideoModal() {
+            if (!heroVideoModal || !modalYoutubeIframe) return;
+            modalYoutubeIframe.src = '';
+            heroVideoModal.classList.remove('is-active');
+            heroVideoModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+            resumeHeroBackgroundVideo();
+            startHeroAutoSlide();
+        }
+
+        document.querySelectorAll('.watch-full-video-trigger').forEach(function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                openHeroVideoModal();
+            });
+        });
+
+        if (closeHeroVideoModalBtn) {
+            closeHeroVideoModalBtn.addEventListener('click', closeHeroVideoModal);
+        }
+
+        if (closeHeroVideoModalBackdrop) {
+            closeHeroVideoModalBackdrop.addEventListener('click', closeHeroVideoModal);
+        }
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                if (heroVideoModal && heroVideoModal.classList.contains('is-active')) {
+                    closeHeroVideoModal();
+                }
+            }
+        });
 
         // ==========================================================
         // WHAT WE DO SECTION (7 LEARNING APPROACHES SLIDER & MODAL)
@@ -1449,25 +1454,25 @@
                     ]
                 },
                 3: {
-                    title: "केस स्टडीज",
+                    title: "चुनौतियों के माध्यम से सीखना",
                     icon: "fa-solid fa-lightbulb",
-                    description: "केस स्टडीज छात्रों को संगठनों और समुदायों द्वारा सामना की जाने वाली वास्तविक चुनौतियों का विश्लेषण करने की चुनौती देती है। मूल कारणों का विश्लेषण करके, समाधानों का मूल्यांकन करके और सिफारिशें प्रस्तुत करके, शिक्षार्थी पेशेवर वातावरण में आवश्यक विश्लेषणात्मक सोच, रणनीतिक तर्क और व्यावहारिक निर्णय लेने का विकास करते हैं।",
+                    description: "चुनौतियों के माध्यम से सीखना छात्रों को सार्थक समस्याओं को हल करने और हर बाधा से सीखने के लिए प्रोत्साहित करता है। परिदृश्यों का मूल्यांकन करके, नवीन समाधान खोजकर और आलोचनात्मक रूप से सोचकर, शिक्षार्थी लचीलापन, आलोचनात्मक सोच और समस्या-समाधान का आत्मविश्वास विकसित करते हैं।",
                     highlights: [
-                        "वास्तविक दुनिया परिदृश्य विश्लेषण और क्रिटिकल थिंकिंग",
-                        "मूल कारणों की पहचान और रणनीतिक योजना",
-                        "सिम्युलेटेड बाधाओं के तहत व्यावहारिक निर्णय लेना",
-                        "प्रस्तावित समाधानों की प्रस्तुति और रक्षा"
+                        "सार्थक चुनौतियों और व्यावहारिक समस्याओं को स्वीकार करना",
+                        "आलोचनात्मक सोच और रणनीतिक समस्या-समाधान",
+                        "चुनौतियों और रचनात्मक गलतियों से सीखना",
+                        "व्यावहारिक समाधानों के माध्यम से आत्मविश्वास निर्माण"
                     ]
                 },
                 4: {
-                    title: "समूह असाइनमेंट",
+                    title: "समूह अध्ययन",
                     icon: "fa-solid fa-people-group",
-                    description: "समूह असाइनमेंट वास्तविक कार्यस्थलों में टीम की गतिशीलता का अनुकरण करते हैं। छात्र जिम्मेदारियों को विभाजित करते हैं, समयसीमा प्रबंधित करते हैं, व्यक्तिगत योगदानों का विश्लेषण करते हैं और व्यापक परियोजनाएं प्रदान करते हैं। यह सामूहिक जवाबदेही, अनुकूलन क्षमता, संघर्ष समाधान और प्रभावी टीम वर्क स्थापित करता है।",
+                    description: "समूह अध्ययन छात्रों को एक सहायक सहकर्मी वातावरण में सहयोग करने में सक्षम बनाता है। एक साथ अध्ययन करके, ज्ञान साझा करके, विचारों पर चर्चा करके और अकादमिक चुनौतियों को हल करने में एक-दूसरे की मदद करके, छात्र टीम वर्क और संचार कौशल को मजबूत करते हैं।",
                     highlights: [
-                        "कार्यस्थल टीम की गतिशीलता और प्रतिनिधिमंडल का अनुकरण",
-                        "परियोजना प्रबंधन, समय सीमा ट्रैकिंग और मील का पत्थर वितरण",
-                        "संघर्ष समाधान और सहयोगात्मक संश्लेषण",
-                        "गुणवत्तापूर्ण परिणामों के लिए साझा जवाबदेही"
+                        "एक साथ अध्ययन करना और ज्ञान साझा करना",
+                        "विचारों पर चर्चा करना और साथियों को सफल होने में मदद करना",
+                        "सीखने और समस्या-समाधान पर सहयोग करना",
+                        "संचार, सहानुभूति और टीम वर्क कौशल का निर्माण करना"
                     ]
                 },
                 5: {
@@ -1502,10 +1507,13 @@
             const modalHighlights = document.getElementById('learningModalHighlights');
             const readMoreBtns = document.querySelectorAll('.card-read-more-btn');
 
+            let activeLearningCardId = null;
+
             function openLearningModal(id) {
                 const currentLang = localStorage.getItem('language') || 'en';
                 const item = (currentLang === 'hi' && learningDataHi[id]) ? learningDataHi[id] : learningData[id];
                 if (!item || !learningModal) return;
+                activeLearningCardId = id;
 
                 if (modalIcon) {
                     modalIcon.innerHTML = `<i class="${item.icon}"></i>`;
@@ -1533,10 +1541,17 @@
 
             function closeLearningModal() {
                 if (!learningModal) return;
+                activeLearningCardId = null;
                 learningModal.classList.remove('is-active');
                 document.body.style.overflow = '';
                 startAutoSlide();
             }
+
+            window.addEventListener('ajmfLanguageChange', function () {
+                if (activeLearningCardId && learningModal && learningModal.classList.contains('is-active')) {
+                    openLearningModal(activeLearningCardId);
+                }
+            });
 
             readMoreBtns.forEach(btn => {
                 btn.addEventListener('click', function (e) {
@@ -1567,92 +1582,6 @@
     });
 </script>
 
-<script src="https://www.youtube.com/iframe_api"></script>
-<script>
-    let heroBgYTPlayer;
-
-    function updateHeroSoundBtnUI(isUnmuted) {
-        const soundBtn = document.getElementById('heroSoundToggleBtn');
-        const soundIcon = document.getElementById('heroSoundIcon');
-        const soundText = document.getElementById('heroSoundText');
-        if (!soundBtn || !soundIcon) return;
-        if (isUnmuted) {
-            soundIcon.className = 'fa-solid fa-volume-high';
-            if (soundText) soundText.textContent = 'Sound On';
-            soundBtn.setAttribute('title', 'Click to Mute');
-            soundBtn.classList.remove('is-muted');
-        } else {
-            soundIcon.className = 'fa-solid fa-volume-xmark';
-            if (soundText) soundText.textContent = 'Sound Off';
-            soundBtn.setAttribute('title', 'Click to Unmute');
-            soundBtn.classList.add('is-muted');
-        }
-    }
-
-    function unmuteHeroVideo() {
-        if (heroBgYTPlayer && typeof heroBgYTPlayer.unMute === 'function') {
-            try {
-                heroBgYTPlayer.unMute();
-                heroBgYTPlayer.setVolume(100);
-                updateHeroSoundBtnUI(true);
-            } catch (err) {
-                console.warn('Hero unMute error:', err);
-            }
-        }
-    }
-
-    function onYouTubeIframeAPIReady() {
-        heroBgYTPlayer = new YT.Player('heroBgVideoIframe', {
-            events: {
-                'onReady': function (e) {
-                    try {
-                        e.target.mute();
-                        updateHeroSoundBtnUI(false);
-                    } catch (err) {
-                        console.warn('Initial mute error:', err);
-                    }
-
-                    if (typeof e.target.setPlaybackQuality === 'function') {
-                        e.target.setPlaybackQuality('hd1080');
-                    }
-                    if (typeof resizeHeroVideo === 'function') {
-                        resizeHeroVideo();
-                    }
-                    e.target.playVideo();
-                },
-                'onStateChange': function (e) {
-                    if (e.data === YT.PlayerState.PLAYING) {
-                        if (typeof e.target.setPlaybackQuality === 'function') {
-                            e.target.setPlaybackQuality('hd1080');
-                        }
-                    }
-                    if (e.data === YT.PlayerState.ENDED) {
-                        e.target.seekTo(0);
-                        e.target.playVideo();
-                    }
-                }
-            }
-        });
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-        const soundBtn = document.getElementById('heroSoundToggleBtn');
-        if (soundBtn) {
-            soundBtn.addEventListener('click', function (e) {
-                e.stopPropagation();
-                if (!heroBgYTPlayer || typeof heroBgYTPlayer.isMuted !== 'function') return;
-                if (heroBgYTPlayer.isMuted()) {
-                    heroBgYTPlayer.unMute();
-                    heroBgYTPlayer.setVolume(100);
-                    updateHeroSoundBtnUI(true);
-                } else {
-                    heroBgYTPlayer.mute();
-                    updateHeroSoundBtnUI(false);
-                }
-            });
-        }
-    });
-</script>
 <script src="js/global-lightbox.js"></script>
 </body>
 
